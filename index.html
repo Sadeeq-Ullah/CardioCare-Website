@@ -1,0 +1,2537 @@
+<!DOCTYPE html>
+<html lang="en" class="overflow-x-hidden scroll-smooth">
+
+<head>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght,GRAD@0,17..18,400..700,111;1,17..18,400..700,111&family=Outfit:wght@100..900&display=swap"
+        rel="stylesheet">
+    <meta charset="UTF-8">
+
+    <!-- Meta Data -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Source Files -->
+    <link rel="stylesheet" href="./src/output.css">
+    <title>CardioCare – Expert Heart Care for a Healthier Life</title>
+</head>
+
+<body class="bg-slate-950 overflow-x-hidden">
+    <header>
+        <div class="flex justify-between max-sm:items-center px-6 py-2.5 max-sm:flex-col">
+            <div class="flex items-center gap-3">
+                <svg class="size-2.5 fill-red-500 animate-pulse" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                    fill="currentColor">
+                    <path
+                        d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z">
+                    </path>
+                </svg>
+                <p class="text-red-500 text-sm font-bold">24/7 Emergency:</p>
+                <span class="text-small-text text-white">+1 (800) CARDIO</span>
+                <span class="text-small-text hidden lg:block text-gray-400">| care@cardiocare.com</span>
+            </div>
+            <div class="flex items-center gap-3">
+                <span class="text-xs text-gray-400">Mon–Sat: 8AM – 8PM</span>
+                <span class="text-xs text-gray-400">|</span>
+                <span class="text-xs text-gray-400">Emergency: 24/7</span>
+            </div>
+        </div>
+        <div class="flex items-center justify-between bg-white max-sm:px-3 px-10 py-4">
+            <div class="flex items-center gap-2">
+                <div class="p-2.5 bg-red-500 rounded-lg">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="white">
+                        <path
+                            d="M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402z" />
+                    </svg>
+                </div>
+                <div>
+                    <div class="font-bold">CardioCare</div>
+                    <div class="text-gray-500 text-small-text w-max max-lg:text-xs lg:leading-1">Heart Specialists
+                    </div>
+                </div>
+            </div>
+            <nav class="lg:flex hidden gap-8 font-bold items-center text-small-text">
+                <a class="relative group py-1" href="">Home<span class="navun-anims group-hover:w-full"></span></a>
+                <a class="relative group py-1" href="">About<span class="group-hover:w-full navun-anims"></span></a>
+                <a class="relative group py-1" href="">Services<span class="group-hover:w-full navun-anims"></span></a>
+                <a class="relative group py-1" href="">Departments<span
+                        class="group-hover:w-full navun-anims"></span></a>
+                <a class="relative group py-1" href="">Appointments<span
+                        class="group-hover:w-full navun-anims"></span></a>
+                <a class="relative group py-1" href="">Blog<span class="group-hover:w-full navun-anims"></span></a>
+                <a class="relative group py-1" href="">Contact<span class="group-hover:w-full navun-anims"></span></a>
+            </nav>
+
+            <!-- Mobile Layout -->
+            <div class="flex gap-1 items-center">
+                <a href="#book-appointment" class="lg:prim-Button prim-mob-Button hover:btn-shadow">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                        <line x1="16" y1="2" x2="16" y2="6" />
+                        <line x1="8" y1="2" x2="8" y2="6" />
+                        <line x1="3" y1="10" x2="21" y2="10" />
+                    </svg>
+                    <span class="text-small-text font-bold">Book Appointment</span>
+                </a>
+                <button id="hamberger-btn" class="lg:hidden p-2 text-slate-600 hover:text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        data-lucide="menu" aria-hidden="true" class="lucide lucide-menu w-6 h-6" id="menu-open">
+                        <path d="M4 5h16"></path>
+                        <path d="M4 12h16"></path>
+                        <path d="M4 19h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-nav-menu" class="bg-slate-900 relative hidden flex-col gap-5 lg:hidden text-white p-7">
+            <nav id="mobile-nav" class="bg-slate-900 flex flex-col gap-6 font-medium">
+                <a class="relative group py-1" href="">Home<span class="navun-anims group-hover:w-full"></span></a>
+                <a class="relative group py-1" href="">About<span class="group-hover:w-full navun-anims"></span></a>
+                <a class="relative group py-1" href="">Services<span class="group-hover:w-full navun-anims"></span></a>
+                <a class="relative group py-1" href="">Departments<span
+                        class="group-hover:w-full navun-anims"></span></a>
+                <a class="relative group py-1" href="">Appointments<span
+                        class="group-hover:w-full navun-anims"></span></a>
+                <a class="relative group py-1" href="">Blog<span class="group-hover:w-full navun-anims"></span></a>
+                <a class="relative group py-1" href="">Contact<span class="group-hover:w-full navun-anims"></span></a>
+            </nav>
+            <a href="#book-appointment" class="prim-Button justify-center text-center">
+                <span class="text-small-text font-bold">Book Appointment</span>
+            </a>
+            <div id="cross-sign" class="absolute top-4 right-6">
+                <svg xmlns="http://w3.org" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-5.5">
+                    <path d="M18 6 6 18"></path>
+                    <path d="m6 6 12 12"></path>
+                </svg>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="flex items-start lg:items-center justify-between p-7 lg:p-15">
+            <div class="flex flex-col mt-7 gap-8">
+                <div class="grid lg:grid-cols-2 w-max gap-2">
+                    <span
+                        class="w-max flex items-center gap-2 text-xs bg-gray-700 rounded-3xl px-6 py-2.5 border border-gray-500 text-white font-bold">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="#DC2626">
+                            <path
+                                d="M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402z">
+                            </path>
+                        </svg>
+                        Board Certified Cardiologist
+                    </span>
+                    <span
+                        class="w-max flex items-center gap-2 text-xs bg-gray-700 rounded-3xl px-4 py-2.5 border border-gray-500 text-white font-bold">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0EA5E9" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                        </svg>
+                        Advanced Diagnostics
+                    </span>
+                    <span
+                        class="w-max flex items-center gap-2 text-xs bg-gray-700 rounded-3xl px-4 py-2.5 border border-gray-500 text-white font-bold">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                        Patient-Centered Care
+                    </span>
+                </div>
+                <h1 class="text-white text-4xl lg:text-5xl font-bold lg:leading-15">Expert Heart Care <br><span
+                        class="text-red-400">For A
+                        Healthier</span> Life</h1>
+                <p class="text-gray-400 text-lg max-w-lg">Providing advanced cardiology services, heart health
+                    consultations,
+                    preventive care, diagnostics, and
+                    personalized treatment plans for patients of all ages.
+                </p>
+                <div class="flex flex-col md:flex-row lg:flex-row  gap-4">
+                    <a href="#book-appointment" class="prim-Button hover:btn-shadow w-max">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="calendar-plus" aria-hidden="true" class="lucide lucide-calendar-plus w-5 h-5">
+                            <path d="M16 18h6"></path>
+                            <path d="M16 2v3"></path>
+                            <path d="M19 15v6"></path>
+                            <path d="M21 11.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h8.3"></path>
+                            <path d="M3 9h18"></path>
+                            <path d="M8 2v3"></path>
+                        </svg>
+                        <span class="text-small-text font-bold">Book Appointment</span>
+                    </a>
+                    <a href=""
+                        class="flex items-center gap-3 py-3.5 text-white px-5 w-max rounded-lg border-2 border-white text-small-text">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="compass" aria-hidden="true" class="lucide lucide-compass w-5 h-5">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path
+                                d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z">
+                            </path>
+                        </svg>
+                        <span>Explore Services</span>
+                    </a>
+                </div>
+                <div class="flex items-center gap-8">
+                    <div class="flex flex-col items-center">
+                        <div class="text-white text-3xl font-bold">20+</div>
+                        <div class="text-gray-400 text-sm">Years Experience</div>
+                    </div>
+                    <div class="flex flex-col items-center border-l-[0.5px] border-gray-700 pl-7">
+                        <div class=" text-white text-3xl font-bold">10K+</div>
+                        <div class="text-gray-400 text-sm">Patients Treated</div>
+                    </div>
+                    <div class="flex flex-col items-center border-l-[0.5px] border-gray-700 pl-7">
+                        <div class="text-white text-3xl font-bold">98%</div>
+                        <div class="text-gray-400 text-sm">Satisfaction Rate</div>
+                    </div>
+                </div>
+            </div>
+            <div class="relative lg:block hidden">
+                <div class="flex items-center absolute -top-5 -left-10 gap-3 w-max bg-white rounded-xl px-5 py-3">
+                    <div class="bg-red-100 rounded-full p-1.5 flex items-center justify-center">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="#DC2626">
+                            <path
+                                d="M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402z">
+                            </path>
+                        </svg>
+                    </div>
+                    <div class="text">
+                        <div class="text-sm font-bold">Heart Rate</div>
+                        <div class="text-xs text-slate-500">72 BPM Normal</div>
+                    </div>
+                </div>
+                <div
+                    class="w-80 mr-20 h-80 xl:w-96 xl:h-96 bg-linear-to-br from-red-600/20 to-slate-600/20 rounded-3xl border border-white/10 flex items-center justify-center overflow-hidden">
+                    <img class="w-lg" src="./src/img/hero-image.webp">
+                </div>
+                <div
+                    class="flex items-center gap-3 w-max bg-white rounded-xl px-5 py-3 absolute bottom-[-20px] right-[-40px]">
+                    <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2">
+                            <path d="M9 12l2 2 4-4"></path>
+                            <circle cx="12" cy="12" r="10"></circle>
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="font-heading font-bold text-sm text-slate-800">Consultation</div>
+                        <div class="text-xs text-slate-500">Available Today</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section
+            class="bg-red-600 py-3.5 px-8 gap-2.5 flex flex-col md:flex-row lg:flex-row justify-between items-center">
+            <div class="flex items-center gap-3.5">
+                <svg class="size-3.5 fill-white animate-pulse" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                    fill="currentColor">
+                    <path
+                        d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z">
+                    </path>
+                </svg>
+                <div class="text">
+                    <span class="text-white mr-3 font-bold">Need Immediate Cardiac Care?</span>
+                    <span class="text-gray-300 text-sm">Our emergency team is available 24/7 to help you.</span>
+                </div>
+            </div>
+            <a href="#" class="rounded-lg px-8 py-3 text-red-500 bg-white text-sm font-bold">Call Emergency Support</a>
+        </section>
+        <section id="book-appointment" class="flex flex-col gap-7 items-center py-12">
+            <div class="section-badge">
+                <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    data-lucide="calendar-check" aria-hidden="true" class="lucide lucide-calendar-check w-3.5 h-3.5">
+                    <path d="M8 2v3"></path>
+                    <path d="M16 2v3"></path>
+                    <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                    <path d="M3 9h18"></path>
+                    <path d="m9 15 2 2 4-4"></path>
+                </svg>
+                Book Now
+            </div>
+            <div class="flex flex-col gap-2.5">
+                <h2 class="md:primary-head primary-small-head text-center">Schedule Your Appointment</h2>
+                <p class="md:primary-para primary-small-para mx-auto text-center">Quick, simple online booking. Our team
+                    will confirm within 2
+                    hours during working hours.</p>
+            </div>
+            <form action="#"
+                class="bg-linear-to-br flex flex-col w-full max-w-6xl gap-7 items-center from-slate-900 to-slate-800 rounded-2xl p-8 lg:p-12 shadow-2xl">
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-3 w-full">
+                    <div class="flex flex-col gap-1.5">
+                        <label for="patient-name" class="text-sm text-white">Patient Name*</label>
+                        <input
+                            class="w-full bg-slate-700 border border-slate-600 text-white rounded-lg px-4 py-3 text-sm focus:outline-red-500"
+                            type="text" name="patient-name" id="patient-name" placeholder="Your full name"
+                            autocomplete="name" required>
+                    </div>
+                    <div class="flex flex-col gap-1.5">
+                        <label for="email-address" class="text-sm text-white">Email Address*</label>
+                        <input
+                            class="bg-slate-700 border border-slate-600 w-full text-white rounded-lg px-4 py-3 text-sm"
+                            type="email" name="email-address" id="email-address" placeholder="your@email.com"
+                            autocomplete="email" required>
+                    </div>
+                    <div class="flex flex-col gap-1.5">
+                        <label for="phone-number" class="text-sm text-white">Phone Number*</label>
+                        <input
+                            class="bg-slate-700 border w-full border-slate-600 text-white rounded-lg px-4 py-3 text-sm"
+                            type="tel" name="phone-number" id="phone-number" placeholder="+1 (555) 000-0000"
+                            autocomplete="tel" required>
+                    </div>
+                    <div class="flex flex-col gap-1.5">
+                        <label for="preferred-date" class="text-sm text-white">Preferred Date*</label>
+                        <input
+                            class="bg-slate-700 w-full border border-slate-600 text-white rounded-lg px-4 py-3 text-sm"
+                            type="date" name="preferred-date" id="preferred-date" autocomplete="mobile" required>
+                    </div>
+                    <div class="flex flex-col gap-1.5">
+                        <label for="department" class="text-sm text-white">Department*</label>
+                        <select
+                            class="bg-slate-700 border w-full border-slate-600 text-white rounded-lg px-4 py-3 text-sm">
+                            <option>General Cardiology</option>
+                            <option>Heart Surgery</option>
+                            <option>Cardiac Rehab</option>
+                            <option>Preventive Cardiology</option>
+                            <option>ECG &amp; Diagnostics</option>
+                        </select>
+                    </div>
+                    <div class="flex flex-col gap-1.5">
+                        <label for="message" class="text-sm text-white">Message*</label>
+                        <input
+                            class="bg-slate-700 border w-full border-slate-600 text-white rounded-lg px-4 py-3 text-sm"
+                            type="text" name="message" id="message" placeholder="Briefly describe your concern"
+                            required>
+                    </div>
+                </div>
+                <a href="#" class="prim-Button hover:btn-shadow">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.5 -0.5 16 16" fill="none"
+                        id="Calendar-Plus-Line--Streamline-Majesticons" height="25" width="25">
+                        <path stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round"
+                            d="M2.5 5.625v6.25a1.25 1.25 0 0 0 1.25 1.25h3.75M2.5 5.625V4.375a1.25 1.25 0 0 1 1.25 -1.25h1.25M2.5 5.625h10m0 0V4.375a1.25 1.25 0 0 0 -1.25 -1.25h-1.25m2.5 2.5v1.875m-2.5 -4.375V1.875m0 1.25H5m0 -1.25v1.25m6.875 6.875v1.875m0 1.875v-1.875m0 0h1.875m-1.875 0h-1.875"
+                            stroke-width="1"></path>
+                    </svg>
+                    <span class="text-small-text font-bold">Schedule Appointment</span>
+                </a>
+            </form>
+        </section>
+        <section class="lg:p-18 p-4 bg-slate-800 flex flex-col lg:flex-row gap-10">
+            <div class="relative">
+                <div class="bg-linear-to-br from-red-700 to-black/10 rounded-3xl p-1">
+                    <div class="rounded-3xl bg-white px-7 pt-10 pb-11 flex items-center flex-col gap-4">
+                        <img src="./src/img/front-view-doctor-holding-pills-hands.webp" alt="">
+                        <div class="text">
+                            <h3 class="text-gray-900 text-[22px] font-medium">Dr. Jonathan Carter</h3>
+                            <p class="text-red-600 text-sm font-medium text-center">Senior Cardiologist, FACC</p>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="absolute -bottom-4 left-18 lg:-bottom-4 lg:-right-30 flex gap-2 rounded-xl bg-slate-700 p-2 lg:p-4 items-center border border-gray-600 w-max">
+                    <div class="bg-red-200 p-2.5 rounded-full">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="award" aria-hidden="true" class="lucide lucide-award w-5 h-5 text-red-600">
+                            <path
+                                d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526">
+                            </path>
+                            <circle cx="12" cy="8" r="6"></circle>
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="text-white font-medium">Board Certified</div>
+                        <div class="text-gray-500 text-sm leading-2.5">American Board of Cardiology</div>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col items-start max-w-sm lg:max-w-xl gap-6 mx-auto">
+                <div class="section-badge">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        data-lucide="user-check" aria-hidden="true" class="lucide lucide-user-check w-3.5 h-3.5">
+                        <path d="m16 11 2 2 4-4"></path>
+                        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                    </svg>
+                    Meet The Doctor
+                </div>
+                <h2 class="md:primary-head primary-small-head">Dedicated to Your Heart Health with 20+
+                    Years of Expertise</h2>
+                <p class="md:primary-para primary-small-para">Dr. Jonathan Carter is a board-certified cardiologist with
+                    over two decades of experience in
+                    diagnosing and treating complex cardiovascular conditions. He specializes in interventional
+                    cardiology, preventive care, and cardiac rehabilitation.
+                </p>
+                <div class="grid grid-cols-2 w-full gap-5 ">
+                    <div class="rounded-xl bg-slate-700 py-3 px-4 border border-gray-600 flex flex-col">
+                        <h3 class="text-red-600 text-2xl font-medium">20+</h3>
+                        <p class="text-gray-400 font-medium">Years Experience</p>
+                    </div>
+                    <div class="rounded-xl bg-slate-700 py-3 px-4 border border-gray-600 flex flex-col">
+                        <h3 class="text-red-600 text-2xl font-medium">10K+</h3>
+                        <p class="text-gray-400 font-medium">Patients Treated</p>
+                    </div>
+                    <div class="rounded-xl bg-slate-700 py-3 px-4 border border-gray-600 flex flex-col">
+                        <h3 class="text-red-600 text-2xl font-medium">15+</h3>
+                        <p class="text-gray-400 font-medium">Certifications</p>
+                    </div>
+                    <div class="rounded-xl bg-slate-700 py-3 px-4 border border-gray-600 flex flex-col">
+                        <h3 class="text-red-600 text-2xl font-medium">50+</h3>
+                        <p class="text-gray-400 font-medium">Research Papers</p>
+                    </div>
+                </div>
+                <ul class="flex flex-col gap-2">
+                    <li class="doctor-item">
+                        <div class="bg-red-100 p-1.5 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" data-lucide="check" aria-hidden="true"
+                                class="lucide lucide-check w-3.5 h-3.5 text-red-600">
+                                <path d="M20 6 9 17l-5-5"></path>
+                            </svg>
+                        </div>
+                        <p>MD, Harvard Medical School, Class of 2001</p>
+                    </li>
+                    <li class="doctor-item">
+                        <div class="doctor-item-svg">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" data-lucide="check" aria-hidden="true"
+                                class="lucide lucide-check w-3.5 h-3.5 text-red-600">
+                                <path d="M20 6 9 17l-5-5"></path>
+                            </svg>
+                        </div>
+                        <p>Fellowship in Interventional Cardiology, Mayo Clinic</p>
+                    </li>
+                    <li class="doctor-item">
+                        <div class="doctor-item-svg">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" data-lucide="check" aria-hidden="true"
+                                class="lucide lucide-check w-3.5 h-3.5 text-red-600">
+                                <path d="M20 6 9 17l-5-5"></path>
+                            </svg>
+                        </div>
+                        <p>Fellow of the American College of Cardiology (FACC)</p>
+                    </li>
+                    <li class="doctor-item">
+                        <div class="doctor-item-svg">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" data-lucide="check" aria-hidden="true"
+                                class="lucide lucide-check w-3.5 h-3.5 text-red-600">
+                                <path d="M20 6 9 17l-5-5"></path>
+                            </svg>
+                        </div>
+                        <p>American Heart Association Certified Specialist</p>
+                    </li>
+                </ul>
+                <a href="#" class="prim-Button hover:btn-shadow">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.5 -0.5 16 16" fill="none"
+                        id="Calendar-Plus-Line--Streamline-Majesticons" height="25" width="25">
+                        <path stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round"
+                            d="M2.5 5.625v6.25a1.25 1.25 0 0 0 1.25 1.25h3.75M2.5 5.625V4.375a1.25 1.25 0 0 1 1.25 -1.25h1.25M2.5 5.625h10m0 0V4.375a1.25 1.25 0 0 0 -1.25 -1.25h-1.25m2.5 2.5v1.875m-2.5 -4.375V1.875m0 1.25H5m0 -1.25v1.25m6.875 6.875v1.875m0 1.875v-1.875m0 0h1.875m-1.875 0h-1.875"
+                            stroke-width="1"></path>
+                    </svg>
+                    <span class="text-small-text font-bold">Book a Consultation</span>
+                </a>
+            </div>
+        </section>
+        <section class="flex items-center gap-10 flex-col justify-center py-15 px-4 lg:px-8">
+            <div class="flex flex-col gap-4 items-center max-w-sm lg:max-w-xl mx-auto">
+                <div class="section-badge">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        data-lucide="heart-pulse" aria-hidden="true" class="lucide lucide-heart-pulse w-3.5 h-3.5">
+                        <path
+                            d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5">
+                        </path>
+                        <path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"></path>
+                    </svg>
+                    Our Services
+                </div>
+                <h2 class="md:primary-head primary-small-head text-center">Comprehensive Cardiac Care Services</h2>
+                <p class="md:primary-para primary-small-para text-center">From diagnostics to rehabilitation, we offer a
+                    full spectrum of
+                    cardiology
+                    services tailored to your heart health needs.
+                </p>
+            </div>
+            <div class="grid grid-cols-[repeat(auto-fit,minmax(300px,1fr))] gap-4 w-full max-w-6xl">
+                <div class="bg-white rounded-2xl p-7 flex flex-col items-start">
+                    <div class="bg-red-100 p-3 rounded-xl mb-13">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#DC2626" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                        </svg>
+                    </div>
+                    <p class="text-slate-500 font-medium">Comprehensive cardiac assessments, risk evaluations, and
+                        personalized preventive care plans to
+                        keep your heart healthy.
+                    </p>
+                    <a href="#" class="flex gap-2 text-red-600 font-medium items-center justify-center mt-5">Learn
+                        More
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="arrow-right" aria-hidden="true">
+                            <path d="M5 12h14"></path>
+                            <path d="m12 5 7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="bg-white rounded-2xl p-7 flex flex-col items-start">
+                    <div class="bg-blue-100 p-3 rounded-xl mb-13">
+                        <svg class="stroke-blue-600" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="none" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                        </svg>
+                    </div>
+                    <p class="text-slate-500 font-medium">Advanced electrocardiography, echocardiography, stress
+                        testing, and Holter monitoring for
+                        accurate heart condition assessment.
+                    </p>
+                    <a href="#"
+                        class="flex gap-2 text-red-600 text-[15px] font-medium items-center justify-center mt-5">Learn
+                        More
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="arrow-right" aria-hidden="true">
+                            <path d="M5 12h14"></path>
+                            <path d="m12 5 7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="bg-white rounded-2xl p-7 flex flex-col items-start">
+                    <div class="bg-purple-200 p-3 rounded-xl mb-13">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="stethoscope" aria-hidden="true"
+                            class="lucide lucide-stethoscope w-6 h-6 text-purple-600">
+                            <path d="M11 2v2"></path>
+                            <path d="M5 2v2"></path>
+                            <path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"></path>
+                            <path d="M8 15a6 6 0 0 0 12 0v-3"></path>
+                            <circle cx="20" cy="10" r="2"></circle>
+                        </svg>
+                    </div>
+                    <p class="text-slate-500 font-medium">Personalized blood pressure control programs combining
+                        medication management, lifestyle coaching,
+                        and continuous monitoring.
+                    </p>
+                    <a href="#"
+                        class="flex gap-2 text-red-600 text-[15px] font-medium items-center justify-center mt-5">Learn
+                        More
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="arrow-right" aria-hidden="true">
+                            <path d="M5 12h14"></path>
+                            <path d="m12 5 7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="bg-white rounded-2xl p-5 flex flex-col items-start">
+                    <div class="bg-green-100 p-3 rounded-xl mb-10">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="shield" aria-hidden="true"
+                            class="lucide lucide-shield w-6 h-6 text-green-600 group-hover:text-white transition-colors">
+                            <path
+                                d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z">
+                            </path>
+                        </svg>
+                    </div>
+                    <p class="text-slate-500 font-medium">Structured recovery programs for heart attack survivors and
+                        surgery patients to restore strength
+                        and improve quality of life.
+                    </p>
+                    <a href="#"
+                        class="flex gap-2 text-red-600 text-[15px] font-medium items-center justify-center mt-5">Learn
+                        More
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="arrow-right" aria-hidden="true">
+                            <path d="M5 12h14"></path>
+                            <path d="m12 5 7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="bg-white rounded-2xl p-5 flex flex-col items-start">
+                    <div class="bg-yellow-100 p-3 rounded-xl mb-10">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#CA8A04" stroke-width="2"
+                            class="group-hover:stroke-white transition-colors">
+                            <path
+                                d="M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402z">
+                            </path>
+                        </svg>
+                    </div>
+                    <p class="text-slate-500 font-medium">Proactive cardiovascular risk reduction through lifestyle
+                        modification, nutritional guidance, and
+                        targeted preventive therapies.
+                    </p>
+                    <a href="#"
+                        class="flex gap-2 text-red-600 text-[15px] font-medium items-center justify-center mt-5">Learn
+                        More
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="arrow-right" aria-hidden="true">
+                            <path d="M5 12h14"></path>
+                            <path d="m12 5 7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+                <div class="bg-white rounded-2xl p-5 flex flex-col items-start">
+                    <div class="bg-red-100 p-3 rounded-xl mb-10">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="siren" aria-hidden="true"
+                            class="lucide lucide-siren w-6 h-6 text-red-600 group-hover:text-white transition-colors">
+                            <path d="M7 18v-6a5 5 0 1 1 10 0v6"></path>
+                            <path d="M5 21a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2z"></path>
+                            <path d="M21 12h1"></path>
+                            <path d="M18.5 4.5 18 5"></path>
+                            <path d="M2 12h1"></path>
+                            <path d="M12 2v1"></path>
+                            <path d="m4.929 4.929.707.707"></path>
+                            <path d="M12 12v6"></path>
+                        </svg>
+                    </div>
+                    <p class="text-slate-500 font-medium">24/7 rapid response care for acute heart conditions including
+                        chest pain, arrhythmias, and
+                        cardiac emergencies requiring immediate attention.
+                    </p>
+                    <a href="#"
+                        class="flex gap-2 text-red-600 text-[15px] font-medium items-center justify-center mt-5">Learn
+                        More
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="arrow-right" aria-hidden="true">
+                            <path d="M5 12h14"></path>
+                            <path d="m12 5 7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="bg-slate-800/40 flex flex-col gap-10 py-15 px-2 lg:px-13 items-center">
+            <div class="flex flex-col gap-7 items-center max-w-sm lg:max-w-xl mx-auto">
+                <div
+                    class="flex gap-2 items-center text-red-400 bg-red-600/20 text-xs font-medium rounded-3xl px-3.5 py-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        data-lucide="star" aria-hidden="true" class="w-3.5 h-3.5">
+                        <path
+                            d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z">
+                        </path>
+                    </svg>
+                    WHY CHOOSE US
+                </div>
+                <div class="flex flex-col max-md:gap-2 items-center">
+                    <h2 class="md:primary-head primary-small-head text-center">The CardioCare Difference</h2>
+                    <p class="md:primary-para primary-small-para text-center">Excellence in cardiac care with a
+                        patient-first approach backed
+                        by
+                        cutting-edge technology.
+                    </p>
+                </div>
+            </div>
+            <div
+                class="grid grid-cols-[repeat(auto-fit,minmax(250px,1fr))] mx-auto w-full gap-3.5 items-center justify-center">
+                <div
+                    class="max-w-md bg-slate-800 rounded-2xl p-7 flex flex-col items-center gap-2.5 border border-gray-600">
+                    <div class="bg-red-600/20 p-3.5 rounded-full">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="users" aria-hidden="true" class="w-7 h-7 text-red-400 ">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                            <path d="M16 3.128a4 4 0 0 1 0 7.744"></path>
+                            <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                        </svg>
+                    </div>
+                    <h3 class="text-white font-bold text-lg">Expert Medical Team</h3>
+                    <p class="text-center text-slate-400 font-medium">Board-certified cardiologists with decades of
+                        combined clinical experience.</p>
+                </div>
+                <div
+                    class="max-w-md bg-slate-800 rounded-2xl p-7 flex flex-col items-center gap-2.5 border border-gray-600">
+                    <div class="bg-blue-600/20 p-3.5 rounded-full">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="microscope" aria-hidden="true"
+                            class="lucide lucide-microscope w-7 h-7 text-blue-400">
+                            <path d="M6 18h8"></path>
+                            <path d="M3 22h18"></path>
+                            <path d="M14 22a7 7 0 1 0 0-14h-1"></path>
+                            <path d="M9 14h2"></path>
+                            <path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"></path>
+                            <path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-white font-bold text-lg">Advanced Technology</h3>
+                    <p class="text-center text-slate-400 font-medium">State-of-the-art diagnostic equipment for precise,
+                        accurate assessments.</p>
+                </div>
+                <div
+                    class="max-w-md bg-slate-800 rounded-2xl p-7 flex flex-col items-center gap-2.5 border border-gray-600">
+                    <div class="bg-green-600/20 p-3.5 rounded-full">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="heart-handshake" aria-hidden="true"
+                            class="lucide lucide-heart-handshake w-7 h-7 text-green-400">
+                            <path
+                                d="M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-white font-bold text-lg">Patient-Centered Care</h3>
+                    <p class="text-center text-slate-400 font-medium">Personalized treatment plans built around your
+                        unique health profile.</p>
+                </div>
+                <div
+                    class="max-w-md bg-slate-800 rounded-2xl p-7 flex flex-col items-center gap-2.5 border border-gray-600">
+                    <div class="bg-yellow-600/20 p-3.5 rounded-full">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="building-2" aria-hidden="true"
+                            class="lucide lucide-building-2 w-7 h-7 text-yellow-400">
+                            <path d="M10 12h4"></path>
+                            <path d="M10 8h4"></path>
+                            <path d="M14 21v-3a2 2 0 0 0-4 0v3"></path>
+                            <path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"></path>
+                            <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-white font-bold text-lg">Modern Facilities</h3>
+                    <p class="text-center text-slate-400 font-medium">Comfortable, fully-equipped clinic designed for
+                        the best patient experience.</p>
+                </div>
+            </div>
+        </section>
+        <section class="flex items-center justify-evenly flex-wrap gap-5 py-15 bg-red-600">
+            <div class="figure-flex">
+                <h2 class="figure-small-head fig-count" data-count="20">20</h2>
+                <p class="figure-para">Years of Experience</p>
+            </div>
+            <div class="figure-flex">
+                <h2 class="figure-small-head fig-count" data-count="10000">10,000+</h2>
+                <p class="figure-para">Patients Treated</p>
+            </div>
+            <div class="figure-flex">
+                <h2 class="figure-small-head fig-count" data-count="98">98</h2>
+                <p class="figure-para">% Patient Satisfaction</p>
+            </div>
+            <div class="figure-flex">
+                <h2 class="figure-small-head">24/7</h2>
+                <p class="figure-para">Emergency Care</p>
+            </div>
+        </section>
+        <section class="bg-slate-950 flex flex-col gap-10 py-15 px-4 lg:px-13 items-center">
+            <div class="flex flex-col gap-7 items-center lg:max-w-xl mx-auto">
+                <div class="section-badge text-sm uppercase">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        data-lucide="git-branch" aria-hidden="true" class="lucide lucide-git-branch w-3.5 h-3.5">
+                        <path d="M15 6a9 9 0 0 0-9 9V3"></path>
+                        <circle cx="18" cy="6" r="3"></circle>
+                        <circle cx="6" cy="18" r="3"></circle>
+                    </svg>
+                    Treatment Process
+                </div>
+                <div class="flex flex-col gap-2 items-center">
+                    <h2 class="md:primary-head primary-small-head text-center">Your Journey to Better Heart Health</h2>
+                    <p class="md:primary-para primary-small-para text-center">A clear, structured approach to cardiac
+                        care from
+                        first visit to
+                        ongoing wellness.
+                    </p>
+                </div>
+            </div>
+            <div class="grid items-center mx-auto justify-center max-md:text-xs grid-cols-[repeat(auto-fit,minmax(250px,1fr))] gap-5 lg:gap-3
+            relative w-full isolate
+            lg:before:content-[''] 
+            lg:before:absolute 
+            lg:before:top-10 
+            lg:before:left-[12.5%] 
+            lg:before:right-[12.5%] 
+            lg:before:h-0.5
+            lg:before:bg-linear-to-r 
+            lg:before:from-red-200 
+            lg:before:via-red-500 
+            lg:before:to-red-200 
+            lg:before:-z-10">
+                <div class="p-7 rounded-xl bg-white flex flex-col gap-2 items-center lg:gap-4 max-w-88 lg:max-w-70">
+                    <div class="">
+                        <div class="bg-red-600 p-5 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                data-lucide="clipboard-list" aria-hidden="true" class="w-9 h-9 text-white">
+                                <rect width="8" height="4" x="8" y="2" rx="1" ry="1"></rect>
+                                <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2">
+                                </path>
+                                <path d="M12 11h4"></path>
+                                <path d="M12 16h4"></path>
+                                <path d="M8 11h.01"></path>
+                                <path d="M8 16h.01"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="font-medium ">1. Consultation</h3>
+                    <p class="text-center text-gray-500 font-medium text-[15px]">Thorough evaluation of your
+                        symptoms,
+                        medical
+                        history, and risk factors.</p>
+                </div>
+                <div class="p-7 rounded-xl bg-white flex flex-col gap-4 items-center lg:gap-4 max-w-88 lg:max-w-70">
+                    <div class="">
+                        <div class="bg-slate-700 p-5 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                data-lucide="scan-heart" aria-hidden="true" class="w-9 h-9 text-white">
+                                <path d="M17 3h2a2 2 0 0 1 2 2v2"></path>
+                                <path d="M21 17v2a2 2 0 0 1-2 2h-2"></path>
+                                <path d="M3 7V5a2 2 0 0 1 2-2h2"></path>
+                                <path d="M7 21H5a2 2 0 0 1-2-2v-2"></path>
+                                <path
+                                    d="M7.828 13.07A3 3 0 0 1 12 8.764a3 3 0 0 1 4.172 4.306l-3.447 3.62a1 1 0 0 1-1.449 0z">
+                                </path>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="font-medium ">2. Diagnosis</h3>
+                    <p class="text-center text-gray-500 font-medium text-[15px]">Advanced diagnostic tests to
+                        accurately
+                        identify your heart condition.</p>
+                </div>
+                <div class="p-7 rounded-xl bg-white flex flex-col gap-4 items-center lg:gap-4 max-w-88 lg:max-w-70">
+                    <div class="">
+                        <div class="bg-red-600 p-5 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                data-lucide="file-text" aria-hidden="true" class="w-9 h-9 text-white">
+                                <path
+                                    d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z">
+                                </path>
+                                <path d="M14 2v5a1 1 0 0 0 1 1h5"></path>
+                                <path d="M10 9H8"></path>
+                                <path d="M16 13H8"></path>
+                                <path d="M16 17H8"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="font-medium ">3. Treatment Plan</h3>
+                    <p class="text-center text-gray-500 font-medium text-[15px]">Personalized treatment strategy
+                        combining evidence-based therapies.</p>
+                </div>
+                <div class="p-7 rounded-xl bg-white flex flex-col gap-4 items-center lg:gap-4 max-w-88 lg:max-w-70">
+                    <div class="">
+                        <div class="bg-slate-700 p-5 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                data-lucide="heart-pulse" aria-hidden="true" class="w-9 h-9 text-white">
+                                <path
+                                    d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5">
+                                </path>
+                                <path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="font-medium ">4. Ongoing Care</h3>
+                    <p class="text-center text-gray-500 font-medium text-[15px]">Continuous monitoring and follow-up
+                        to
+                        ensure lasting heart health.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="bg-slate-800 flex flex-col gap-10 py-15 px-4 lg:px-14 items-center w-full mx-auto">
+            <div class="flex flex-col gap-7 items-center justify-center">
+                <div class="section-badge text-sm uppercase">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        data-lucide="layout-grid" aria-hidden="true" class="lucide lucide-layout-grid w-3.5 h-3.5">
+                        <rect width="7" height="7" x="3" y="3" rx="1"></rect>
+                        <rect width="7" height="7" x="14" y="3" rx="1"></rect>
+                        <rect width="7" height="7" x="14" y="14" rx="1"></rect>
+                        <rect width="7" height="7" x="3" y="14" rx="1"></rect>
+                    </svg>
+                    Departments
+                </div>
+                <div class="flex gap-2 flex-col items-center">
+                    <h2 class="md:primary-head primary-small-head text-center">Specialized Medical Departments</h2>
+                    <p class="md:primary-para primary-small-para text-center">Each department staffed with
+                        sub-specialists and equipped with
+                        the latest cardiac care technology.
+                    </p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 w-full max-w-7xl">
+                <div class="rounded-xl bg-linear-to-br from-red-600 to-red-900 p-6 flex flex-col gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="heart-pulse"
+                        aria-hidden="true" class="w-10 h-10 mb-4">
+                        <path
+                            d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5">
+                        </path>
+                        <path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"></path>
+                    </svg>
+                    <h3 class="font-bold text-white text-xl">General Cardiology</h3>
+                    <p class="figure-para text-[15px]">Comprehensive heart care covering diagnosis, management, and
+                        prevention of cardiovascular
+                        disease.
+                    </p>
+                    <p class="figure-para text-[12px] font-medium">4 Specialists Available</p>
+                </div>
+                <div class="rounded-xl bg-slate-600 p-6 flex flex-col gap-2">
+                    <div class="rounded-xl bg-red-200 p-2 w-max mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="activity" aria-hidden="true" class="w-6 h-6 text-red-600">
+                            <path
+                                d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-white text-xl">Interventional Cardiology</h3>
+                    <p class="figure-para text-[15px]">Catheter-based procedures including angioplasty, stenting, and
+                        valve interventions.
+                    </p>
+                    <p class="figure-para text-[12px] font-medium">3 Interventional Cardiologists</p>
+                </div>
+                <div class="rounded-xl bg-slate-600 p-6 flex flex-col gap-2">
+                    <div class="rounded-xl bg-blue-200 p-2 w-max mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="heart-pulse" aria-hidden="true" class="w-6 h-6 text-blue-600">
+                            <path
+                                d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5">
+                            </path>
+                            <path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-white text-xl">Cardiac Imaging</h3>
+                    <p class="figure-para text-[15px]">Advanced echocardiography, cardiac CT, MRI, and nuclear imaging
+                        diagnostics.
+                    </p>
+                    <p class="figure-para text-[12px] font-medium">2 Imaging Specialists</p>
+                </div>
+                <div class="rounded-xl bg-slate-600 p-6 flex flex-col gap-2">
+                    <div class="rounded-xl bg-green-200 p-2 w-max mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="dumbbell" aria-hidden="true" class="w-6 h-6 text-green-600">
+                            <path
+                                d="M17.596 12.768a2 2 0 1 0 2.829-2.829l-1.768-1.767a2 2 0 0 0 2.828-2.829l-2.828-2.828a2 2 0 0 0-2.829 2.828l-1.767-1.768a2 2 0 1 0-2.829 2.829z">
+                            </path>
+                            <path d="m2.5 21.5 1.4-1.4"></path>
+                            <path d="m20.1 3.9 1.4-1.4"></path>
+                            <path
+                                d="M5.343 21.485a2 2 0 1 0 2.829-2.828l1.767 1.768a2 2 0 1 0 2.829-2.829l-6.364-6.364a2 2 0 1 0-2.829 2.829l1.768 1.767a2 2 0 0 0-2.828 2.829z">
+                            </path>
+                            <path d="m9.6 14.4 4.8-4.8"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-white text-xl">Cardiac Rehabilitation</h3>
+                    <p class="figure-para text-[15px]">Post-cardiac event recovery with supervised exercise and
+                        educational programs.</p>
+                    <p class="figure-para text-[12px] font-medium">Dedicated Rehab Center</p>
+                </div>
+                <div class="rounded-xl bg-slate-600 p-6 flex flex-col gap-2">
+                    <div class="rounded-xl bg-purple-200 p-2 w-max mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="zap" aria-hidden="true" class="lucide lucide-zap w-6 h-6 text-purple-600">
+                            <path
+                                d="M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-white text-xl">Electrophysiology</h3>
+                    <p class="figure-para text-[15px]">Specialized arrhythmia diagnosis and management including
+                        ablation and pacemakers.</p>
+                    <p class="figure-para text-[12px] font-medium">2 EP Specialists</p>
+                </div>
+                <div class="rounded-xl bg-linear-to-br from-slate-800 to-slate-900 p-5 flex flex-col gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        data-lucide="siren" aria-hidden="true" class="w-10 h-10 mb-4 text-red-400">
+                        <path d="M7 18v-6a5 5 0 1 1 10 0v6"></path>
+                        <path d="M5 21a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2z"></path>
+                        <path d="M21 12h1"></path>
+                        <path d="M18.5 4.5 18 5"></path>
+                        <path d="M2 12h1"></path>
+                        <path d="M12 2v1"></path>
+                        <path d="m4.929 4.929.707.707"></path>
+                        <path d="M12 12v6"></path>
+                    </svg>
+                    <h3 class="font-bold text-white text-xl">Emergency Cardiology</h3>
+                    <p class="figure-para text-[15px]">Rapid response cardiac emergency unit available 24 hours a day, 7
+                        days a week.</p>
+                    <p class="figure-para text-[12px] font-medium">24/7 Availability</p>
+                </div>
+            </div>
+        </section>
+        <section class="bg-slate-950 flex flex-col gap-10 py-15 px-10 items-center w-full">
+            <div class="flex flex-col gap-7 items-center">
+                <div class="section-badge text-sm uppercase">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="message-square"
+                        aria-hidden="true" class="lucide lucide-message-square w-3.5 h-3.5">
+                        <path
+                            d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z">
+                        </path>
+                    </svg>
+                    Testimonials
+                </div>
+                <div class="flex flex-col gap-2 items-center">
+                    <h2 class="md:primary-head primary-small-head text-center">What Our Patients Say</h2>
+                    <p class="md:primary-para primary-small-para text-center">Thousands of patients trust CardioCare
+                        with their heart health.
+                        Here are their stories.
+                    </p>
+                </div>
+            </div>
+            <div class="w-full py-8 max-w-[1168px] mx-auto">
+                <div class="overflow-hidden">
+                    <div id="testi-track" class="flex gap-7">
+                        <div
+                            class="testCard-space rounded-2xl shrink-0 bg-white p-8 flex flex-col gap-3.5 w-full md:w-[calc((100%-28px)/2)] lg:w-[calc((100%-56px)/3)]">
+                            <span class="text-yellow-600">★★★★★</span>
+                            <p class="text-black/40 text-[14.5px] font-medium">"I've been managing
+                                hypertension for 5 years and the team here has completely transformed my approach. My
+                                blood
+                                pressure is now perfectly controlled and I feel better than I have in years."
+                            </p>
+                            <div class="flex gap-2.5 items-start justify-start">
+                                <div
+                                    class="bg-blue-600 text-white font-bold rounded-full p-2 size-10 flex items-center justify-center">
+                                    SE</div>
+                                <div class="">
+                                    <div class="font-medium text-[14.5px]">Michael Johnson</div>
+                                    <div class="text-[12.5px] text-black/60">Cardiac Patient, 2023</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="rounded-2xl shrink-0 bg-white p-8 flex flex-col gap-3.5 w-full md:w-[calc((100%-28px)/2)] lg:w-[calc((100%-56px)/3)]">
+                            <span class="text-yellow-600">★★★★★</span>
+                            <p class="text-black/40 text-[14.5px] font-medium">"The cardiac rehabilitation program was
+                                exceptional. The team guided me through every step of my recovery after my bypass
+                                surgery.
+                                I'm back to hiking and enjoying life fully!"
+                            </p>
+                            <div class="flex gap-2.5 items-start justify-start">
+                                <div
+                                    class="bg-green-600 text-white font-bold rounded-full p-2 size-10 flex items-center justify-center">
+                                    RB</div>
+                                <div class="">
+                                    <div class="font-medium text-[14.5px]">Robert Barnes</div>
+                                    <div class="text-[12.5px] text-black/60">Bypass Patient, 2023</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="rounded-2xl shrink-0 bg-white p-8 flex flex-col gap-3.5 w-full md:w-[calc((100%-28px)/2)] lg:w-[calc((100%-56px)/3)]">
+                            <span class="text-yellow-600">★★★★★</span>
+                            <p class="text-black/40 text-[14.5px] font-medium">"As a diabetic with heart disease risk, I
+                                needed specialized care. Dr. Carter's preventive program has significantly reduced my
+                                cardiovascular risk factors. Highly recommend this clinic."
+                            </p>
+                            <div class="flex gap-2.5 items-start justify-start">
+                                <div
+                                    class="bg-purple-600 text-white font-bold rounded-full p-2 size-10 flex items-center justify-center">
+                                    LP</div>
+                                <div class="">
+                                    <div class="font-medium text-[14.5px]">Linda Park</div>
+                                    <div class="text-[12.5px] text-black/60">Preventive Care Patient, 2024</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="rounded-2xl shrink-0 bg-white p-8 flex flex-col gap-3.5 w-full md:w-[calc((100%-28px)/2)] lg:w-[calc((100%-56px)/3)]">
+                            <span class="text-yellow-600">★★★★★</span>
+                            <p class="text-black/40 text-[14.5px] font-medium">"I called the emergency line at 3am with
+                                symptoms. The response was immediate and professional. Turned out I had an arrhythmia
+                                that
+                                needed urgent attention. They were lifesavers."
+                            </p>
+                            <div class="flex gap-2.5 items-start justify-start">
+                                <div
+                                    class="bg-orange-600 text-white font-bold rounded-full p-2 size-10 flex items-center justify-center">
+                                    TW</div>
+                                <div class="">
+                                    <div class="font-medium text-[14.5px]">Thomas Wilson</div>
+                                    <div class="text-[12.5px] text-black/60">Emergency Patient, 2024</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="rounded-2xl shrink-0 bg-white p-8 flex flex-col gap-3.5 w-full md:w-[calc((100%-28px)/2)] lg:w-[calc((100%-56px)/3)]">
+                            <span class="text-yellow-600">★★★★★</span>
+                            <p class="text-black/40 text-[14.5px] font-medium">"Dr. Carter literally saved my life.
+                                After
+                                experiencing chest pains, he immediately ran diagnostics and caught a 90% blockage. The
+                                entire team's professionalism and care was extraordinary."
+                            </p>
+                            <div class="flex gap-2.5 items-start justify-start">
+                                <div
+                                    class="bg-red-800 text-white font-bold rounded-full p-2 size-10 flex items-center justify-center">
+                                    MJ</div>
+                                <div class="">
+                                    <div class="font-medium text-[14.5px]">Michael Johnson</div>
+                                    <div class="text-[12.5px] text-black/60">Cardiac Patient, 2023</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="rounded-2xl shrink-0 bg-white p-8 flex flex-col gap-3.5 w-full md:w-[calc((100%-28px)/2)] lg:w-[calc((100%-56px)/3)]">
+                            <span class="text-yellow-600">★★★★★</span>
+                            <p class="text-black/40 text-[14.5px] font-medium">"The online booking system is so
+                                convenient.
+                                I got an appointment within 48 hours. The ECG results were explained clearly and the
+                                treatment plan was straightforward. Excellent experience."
+                            </p>
+                            <div class="flex gap-2.5 items-start justify-start">
+                                <div
+                                    class="bg-green-800 text-white font-bold rounded-full p-2 size-10 flex items-center justify-center">
+                                    AM</div>
+                                <div class="">
+                                    <div class="font-medium text-[14.5px]">Amanda Moore</div>
+                                    <div class="text-[12.5px] text-black/60">Diagnostics Patient, 2024</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex gap-5 w-full items-center justify-center my-7.5">
+                    <div id="left-btn" class="border-2 border-red-600 p-2 rounded-full text-red-600 cursor-pointer">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-left"
+                            aria-hidden="true" class="w-5 h-5">
+                            <path d="m15 18-6-6 6-6"></path>
+                        </svg>
+                    </div>
+                    <div class="flex gap-2">
+                        <button class="snap-btn testi-slide-btn"></button>
+                        <button class="snap-btn testi-slide-btn"></button>
+                        <button class="snap-btn testi-slide-btn"></button>
+                        <button class="snap-btn testi-slide-btn"></button>
+                        <button class="snap-btn testi-slide-btn"></button>
+                        <button class="snap-btn testi-slide-btn"></button>
+                    </div>
+                    <div id="right-btn" class="border-2 border-red-600 p-2 rounded-full text-red-600 cursor-pointer">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-right"
+                            aria-hidden="true" class="w-5 h-5">
+                            <path d="m9 18 6-6-6-6"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="bg-slate-800 flex flex-col gap-10 py-15 px-4 lg:px-13 items-center">
+            <div class="flex flex-col gap-7 items-center">
+                <div class="section-badge text-sm uppercase">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        data-lucide="rss" aria-hidden="true" class="lucide lucide-rss w-3.5 h-3.5">
+                        <path d="M4 11a9 9 0 0 1 9 9"></path>
+                        <path d="M4 4a16 16 0 0 1 16 16"></path>
+                        <circle cx="5" cy="19" r="1"></circle>
+                    </svg>
+                    Health Blog
+                </div>
+                <div class="flex flex-col gap-2">
+                    <h2 class="md:primary-head primary-small-head text-center">Heart Health Insights</h2>
+                    <p class="md:primary-para primary-small-para text-center">Expert articles on cardiology, preventive
+                        care, healthy living,
+                        and the latest in heart health research.
+                    </p>
+                </div>
+            </div>
+            <div class="grid grid-cols-[repeat(auto-fit,minmax(400px,1fr))] gap-5 w-full">
+                <div class="rounded-2xl border-2 border-white overflow-hidden w-full max-w-[345px] lg:max-w-md">
+                    <div class="flex flex-col gap-3 p-3 bg-linear-to-r from-red-600 to-red-700">
+                        <div class="text-sm font-medium text-white rounded-3xl bg-white/30 w-max px-2.5 py-0.5">Heart
+                            Health</div>
+                        <svg class="size-20 self-center mb-7" viewBox="0 0 24 24" fill="rgba(255,255,255,0.2)">
+                            <path
+                                d="M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402z">
+                            </path>
+                        </svg>
+                    </div>
+                    <div class="bg-white p-4 flex flex-col gap-3">
+                        <span class="flex gap-1.5 text-sm text-gray-500/80 items-center font-medium">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" data-lucide="calendar" aria-hidden="true"
+                                class="lucide lucide-calendar w-3.5 h-3.5">
+                                <path d="M8 2v3"></path>
+                                <path d="M16 2v3"></path>
+                                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                                <path d="M3 9h18"></path>
+                            </svg>
+                            May 15, 2026
+                        </span>
+                        <h3 class="font-bold text-lg text-black/75 leading-6">10 Early Warning Signs of Heart Disease
+                            You Shouldn't Ignore</h3>
+                        <p class="text-gray-500/80">Learn the subtle symptoms that could indicate cardiovascular
+                            issues and when to seek
+                            immediate medical attention.
+                        </p>
+                        <a href="cardiac-rehabilitation.html"
+                            class="mt-4 flex items-center gap-1 text-red-600 text-[15px] font-semibold hover:gap-2 transition-all">Read
+                            Article<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                data-lucide="arrow-right" aria-hidden="true" class="w-4.5 h-4.5">
+                                <path d="M5 12h14"></path>
+                                <path d="m12 5 7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="rounded-2xl border-2 border-white overflow-hidden w-full max-w-[345px] lg:max-w-md">
+                    <div class="flex flex-col gap-3 p-3 bg-linear-to-r from-blue-600 to-blue-700">
+                        <div class="text-sm font-medium text-white rounded-3xl bg-white/30 w-max px-2.5 py-0.5">
+                            Preventive Care</div>
+                        <svg class="size-20 mb-7 self-center" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                            fill="none" stroke="#ffffff33" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" data-lucide="activity" aria-hidden="true">
+                            <path
+                                d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2">
+                            </path>
+                        </svg>
+                    </div>
+                    <div class="bg-white p-4 flex flex-col gap-3">
+                        <span class="flex gap-1.5 text-sm text-gray-500/80 items-center font-medium">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" data-lucide="calendar" aria-hidden="true"
+                                class="lucide lucide-calendar w-3.5 h-3.5">
+                                <path d="M8 2v3"></path>
+                                <path d="M16 2v3"></path>
+                                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                                <path d="M3 9h18"></path>
+                            </svg>
+                            April 28, 2026
+                        </span>
+                        <h3 class="font-bold text-lg text-black/75 leading-6">How to Lower Your Blood Pressure
+                            Naturally: A Cardiologist's Guide</h3>
+                        <p class="text-gray-500/80">Evidence-based lifestyle changes that can significantly reduce blood
+                            pressure without relying solely on medication.
+                        </p>
+                        <a href="cardiac-rehabilitation.html"
+                            class="mt-4 flex items-center gap-1 text-red-600 text-[15px] font-semibold hover:gap-2 transition-all">Read
+                            Article<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                data-lucide="arrow-right" aria-hidden="true" class="w-4.5 h-4.5">
+                                <path d="M5 12h14"></path>
+                                <path d="m12 5 7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="rounded-2xl border-2 border-white overflow-hidden w-full max-w-[345px] lg:max-w-md">
+                    <div class="flex flex-col gap-3 p-3 bg-linear-to-r from-green-600 to-green-700">
+                        <div class="text-sm font-medium text-white rounded-3xl bg-white/30 w-max px-2.5 py-0.5">
+                            Healthy Living</div>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#ffffff33"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="salad"
+                            aria-hidden="true" class="size-20 self-center mb-7">
+                            <path
+                                d="M19.496 12a2.5 2.5 0 0 0 .399-2.214A2 2 0 0 0 20.32 6.5 2 2 0 0 0 19 3a2 2 0 0 0-1.5.68 2 2 0 0 0-3.287.424 2.5 2.5 0 0 0-3.189 2.06A3 3 0 0 0 12 12l4-4">
+                            </path>
+                            <path d="M4 12a1 1 0 0 0-.99 1.133A9 9 0 0 0 12 21a9 9 0 0 0 8.99-7.867A1 1 0 0 0 20 12z">
+                            </path>
+                            <path d="M7 21h10"></path>
+                            <path d="M9.85 6.907A3.5 3.5 0 0 0 5.05 12"></path>
+                        </svg>
+                    </div>
+                    <div class="bg-white p-4 flex flex-col gap-3">
+                        <span class="flex gap-1.5 text-sm text-gray-500/80 items-center font-medium">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" data-lucide="calendar" aria-hidden="true"
+                                class="lucide lucide-calendar w-3.5 h-3.5">
+                                <path d="M8 2v3"></path>
+                                <path d="M16 2v3"></path>
+                                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                                <path d="M3 9h18"></path>
+                            </svg>
+                            April 10, 2026
+                        </span>
+                        <h3 class="font-bold text-lg text-black/75 leading-6">The Mediterranean Diet & Heart Health:
+                            What the Science Says
+                        </h3>
+                        <p class="text-gray-500/80">Exploring decades of research on how the Mediterranean eating
+                            pattern protects against cardiovascular disease.
+                        </p>
+                        <a href="cardiac-rehabilitation.html"
+                            class="mt-4 flex items-center gap-1 text-red-600 text-[15px] font-semibold hover:gap-2 transition-all">Read
+                            Article<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                data-lucide="arrow-right" aria-hidden="true" class="w-4.5 h-4.5">
+                                <path d="M5 12h14"></path>
+                                <path d="m12 5 7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="hover:bg-red-500 hover:text-white flex items-center gap-3 py-3.5 text-red-500 px-5 rounded-lg border-2 border-red-500 
+">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="book-open"
+                    aria-hidden="true" class="w-5 h-5">
+                    <path d="M12 5v16"></path>
+                    <path
+                        d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z">
+                    </path>
+                </svg>
+                <span class="text-small-text font-bold">View All Articles</span>
+            </a>
+        </section>
+        <section class="bg-slate-950 flex flex-col gap-10 py-15 px-4 lg:px-13 items-center">
+            <div class="flex flex-col gap-7 items-center">
+                <div class="section-badge text-sm uppercase">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="help-circle"
+                        aria-hidden="true" class="w-3.5 h-3.5">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5"></path>
+                        <path d="M12 17h.01"></path>
+                    </svg>
+                    FAQ
+                </div>
+                <div class="flex flex-col gap-2">
+                    <h2 class="md:primary-head primary-small-head text-center">Frequently Asked Questions</h2>
+                    <p class="md:primary-para primary-small-para text-center">Everything you need to know about our
+                        services and booking
+                        process.
+                    </p>
+                </div>
+            </div>
+            <div class="max-w-6xl w-full flex flex-col gap-8">
+                <div class="text-white faq-item border-b w-full pb-5.5">
+                    <div
+                        class="faq-switch flex justify-between w-full gap-5 items-center hover:text-red-500 cursor-pointer">
+                        <h4 class="font-bold">How do I book an appointment?</h4>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="plus" aria-hidden="true"
+                            class="faq-icon w-5 h-5 text-red-600 faq-icon flex-shrink-0">
+                            <path d="M5 12h14"></path>
+                            <path d="M12 5v14"></path>
+                        </svg>
+                    </div>
+                    <div class="text-display grid grid-rows-[0fr] transition-all duration-300 ease-in-out">
+                        <div class="overflow-hidden">
+                            <p class=" pt-5.5 text-gray-500">You can book online using
+                                the
+                                appointment form above, call our
+                                clinic directly at +1 (800)
+                                CARDIO, or email us at care@cardiocare.com. We confirm all appointments within 2
+                                business
+                                hours.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-white faq-item border-b w-full pb-5.5">
+                    <div
+                        class="faq-switch flex justify-between w-full gap-5 items-center hover:text-red-500 cursor-pointer">
+                        <h4 class="font-bold">What heart conditions do you treat?</h4>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="plus" aria-hidden="true"
+                            class="faq-icon w-5 h-5 text-red-600 faq-icon flex-shrink-0">
+                            <path d="M5 12h14"></path>
+                            <path d="M12 5v14"></path>
+                        </svg>
+                    </div>
+                    <div class="text-display grid grid-rows-[0fr] transition-all duration-300 ease-in-out">
+                        <div class="overflow-hidden">
+                            <p class=" pt-5.5 text-gray-500">We treat a comprehensive range of
+                                cardiovascular conditions including coronary artery disease, heart failure, arrhythmias,
+                                hypertension, valvular heart disease, peripheral artery disease, and more. Our
+                                specialists are experienced in both common and complex cardiac conditions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-white faq-item border-b w-full pb-5.5">
+                    <div
+                        class="faq-switch flex justify-between w-full gap-5 items-center hover:text-red-500 cursor-pointer">
+                        <h4 class="font-bold">Do you offer emergency consultations?</h4>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="plus" aria-hidden="true"
+                            class="faq-icon w-5 h-5 text-red-600 faq-icon flex-shrink-0">
+                            <path d="M5 12h14"></path>
+                            <path d="M12 5v14"></path>
+                        </svg>
+                    </div>
+                    <div class="text-display grid grid-rows-[0fr] transition-all duration-300 ease-in-out">
+                        <div class="overflow-hidden">
+                            <p class=" pt-5.5 text-gray-500">Yes, our emergency cardiac care line
+                                is available 24 hours a day, 7 days a week. If you're experiencing chest pain, shortness
+                                of breath, or other acute cardiac symptoms, please call +1 (800) CARDIO immediately or
+                                visit our emergency unit.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-white faq-item border-b w-full pb-5.5">
+                    <div
+                        class="faq-switch flex justify-between w-full gap-5 items-center hover:text-red-500 cursor-pointer">
+                        <h4 class="font-bold">What insurance plans are accepted?</h4>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="plus" aria-hidden="true"
+                            class="faq-icon w-5 h-5 text-red-600 faq-icon flex-shrink-0">
+                            <path d="M5 12h14"></path>
+                            <path d="M12 5v14"></path>
+                        </svg>
+                    </div>
+                    <div class="text-display grid grid-rows-[0fr] transition-all duration-300 ease-in-out">
+                        <div class="overflow-hidden">
+                            <p class=" pt-5.5 text-gray-500">We accept most major insurance plans
+                                including Medicare, Medicaid, Blue Cross Blue Shield, Aetna, Cigna, UnitedHealth, and
+                                many more. Please contact our billing team to verify your specific plan coverage before
+                                your appointment.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-white faq-item border-b w-full pb-5.5">
+                    <div
+                        class="faq-switch flex justify-between w-full gap-5 items-center hover:text-red-500 cursor-pointer">
+                        <h4 class="font-bold">How long does a first consultation take?</h4>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="plus" aria-hidden="true"
+                            class="faq-icon w-5 h-5 text-red-600 faq-icon flex-shrink-0">
+                            <path d="M5 12h14"></path>
+                            <path d="M12 5v14"></path>
+                        </svg>
+                    </div>
+                    <div class="text-display grid grid-rows-[0fr] transition-all duration-300 ease-in-out">
+                        <div class="overflow-hidden">
+                            <p class=" pt-5.5 text-gray-500">An initial consultation typically
+                                takes 45-60 minutes. This includes a detailed medical history review, physical
+                                examination, and if needed, initial diagnostic tests such as an ECG. Comprehensive
+                                evaluations requiring additional imaging may take longer.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-white faq-item border-b w-full pb-5.5">
+                    <div
+                        class="faq-switch flex justify-between w-full gap-5 items-center hover:text-red-500 cursor-pointer">
+                        <h4 class="font-bold">Do you offer telemedicine consultations?</h4>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="plus" aria-hidden="true"
+                            class="faq-icon w-5 h-5 text-red-600 faq-icon flex-shrink-0">
+                            <path d="M5 12h14"></path>
+                            <path d="M12 5v14"></path>
+                        </svg>
+                    </div>
+                    <div class="text-display grid grid-rows-[0fr] transition-all duration-300 ease-in-out">
+                        <div class="overflow-hidden">
+                            <p class=" pt-5.5 text-gray-500">Yes, we offer secure video
+                                consultations for follow-up visits, medication reviews, and initial assessments (where
+                                no physical examination is required). Telemedicine appointments are available Monday
+                                through Saturday, 9AM to 5PM.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section
+            class="w-full py-16 bg-linear-to-br from-slate-900 from-50% via-slate-950 via-60% to-red-900 flex flex-col gap-10 px-4 lg:px-13 items-center">
+            <div class="flex flex-col gap-7 items-center">
+                <div
+                    class="flex gap-2 bg-red-600/20 text-red-400 items-center justify-center py-2 px-3 outline-1 outline-red-500 rounded-2xl font-bold text-xs uppercase">
+                    <svg class="size-[14px]" viewBox="0 0 24 24" fill="#FCA5A5">
+                        <path
+                            d="M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402z">
+                        </path>
+                    </svg>
+                    Take Action Today
+                </div>
+                <div class="lg:max-w-lg flex flex-col gap-2 items-center">
+                    <h2 class="lg:primary-head primary-small-head text-center">Take The First Step Toward
+                        Better Heart Health</h2>
+                    <p class="lg:primary-para primary-small-para text-center">Don't wait until symptoms become
+                        emergencies. Schedule your
+                        cardiac consultation today and invest in the health of your heart.
+                    </p>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row items-center gap-5">
+                <a href="" class="prim-Button hover:btn-shadow">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="calendar-plus"
+                        aria-hidden="true" class="w-5 h-5">
+                        <path d="M16 18h6"></path>
+                        <path d="M16 2v3"></path>
+                        <path d="M19 15v6"></path>
+                        <path d="M21 11.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h8.3"></path>
+                        <path d="M3 9h18"></path>
+                        <path d="M8 2v3"></path>
+                    </svg>
+                    <span class="text-small-text font-bold">Book Appointment</span>
+                </a>
+                <a href=""
+                    class="flex items-center gap-3 py-3.5 hover:-translate-y-0.5 transition-transform hover:bg-slate-700/50 text-white px-5 w-max rounded-lg border-2 border-white text-small-text">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="phone"
+                        aria-hidden="true" class="w-5 h-5 text-white">
+                        <path
+                            d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384">
+                        </path>
+                    </svg>
+                    <span>Contact Clinic</span>
+                </a>
+            </div>
+        </section>
+        <section class="w-full py-16 to-red-900 flex flex-col gap-10 px-4 lg:px-13 items-center">
+            <div class="flex flex-col gap-7 items-center">
+                <div class="flex bg-red-600 items-center justify-center p-3 rounded-full">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="mail"
+                        aria-hidden="true" class="w-6 h-6 text-white">
+                        <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                        <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    </svg>
+                </div>
+                <div class="flex flex-col gap-2 items-center">
+                    <h2 class="md:primary-head primary-small-head text-center">Subscribe to Heart Health Updates</h2>
+                    <p class="md:primary-para primary-small-para text-center">Receive expert health tips, wellness
+                        updates, cardiology news,
+                        and clinic announcements directly to your inbox.
+                    </p>
+                </div>
+                <div class="w-full">
+                    <form class="w-full max-w-md mx-auto flex flex-col md:flex-row gap-2 items-center justify-center"
+                        action="#" method="post">
+                        <input class="w-full py-3 px-3.5 text-slate-300 bg-slate-700/50 border border-gray-700 rounded-lg          transition-all duration-200
+                        focus:outline-hidden
+                        focus:ring-1 
+                        focus:ring-red-500
+                        focus:shadow-[0_0_15px_rgba(239,68,68,0.35)]" type="email" name="email" id="email"
+                            placeholder="Enter your email address">
+                        <button type="submit"
+                            class="flex gap-2 items-center hover:btn-shadow hover:-translate-y-0.5 transition-transform cursor-pointer justify-center bg-red-700 text-white rounded-lg py-3 px-3.5">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                data-lucide="send" aria-hidden="true" class="w-4 h-4">
+                                <path
+                                    d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z">
+                                </path>
+                                <path d="M20.7 3.3 9.34 14.66"></path>
+                            </svg>
+                            Subscribe
+                        </button>
+                    </form>
+                    <p class="text-slate-500 text-[13px] text-center mt-2.5 font-medium">No spam, ever. Unsubscribe at
+                        any time.</p>
+                </div>
+            </div>
+        </section>
+        <section class="bg-slate-950 flex flex-col gap-10 py-15 px-4 lg:px-13 items-center">
+            <div class="flex flex-col gap-7 items-center">
+                <div class="section-badge text-sm uppercase">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="map-pin"
+                        aria-hidden="true" class="w-3.5 h-3.5">
+                        <path
+                            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                        </path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    Contact Us
+                </div>
+                <div class="flex flex-col gap-2 items-center">
+                    <h2 class="md:primary-head primary-small-head text-center">Get In Touch</h2>
+                    <p class="md:primary-para primary-small-para text-center">We're here to answer your questions and
+                        help you on your heart
+                        health journey.
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid w-full md:grid-cols-2 lg:grid-cols-3 gap-5">
+                <div class="w-full rounded-2xl bg-white p-8 flex flex-col justify-center items-center">
+                    <div class="p-3.5 rounded-full bg-red-200 felx items-center justify-center mb-10">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="phone-call"
+                            aria-hidden="true" class="w-7 h-7 text-red-600">
+                            <path d="M13 2a9 9 0 0 1 9 9"></path>
+                            <path d="M13 6a5 5 0 0 1 5 5"></path>
+                            <path
+                                d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-red-600 text-lg font-bold">+1 (800) CARDIO</h3>
+                    <p class="text-gray-500 font-medium">Available 24 hours, 7 days a week</p>
+                </div>
+                <div class="w-full rounded-2xl bg-white p-8 flex flex-col justify-center items-center">
+                    <div class="p-3.5 rounded-full bg-blue-200 felx items-center justify-center mb-10">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="map-pin"
+                            aria-hidden="true" class="w-7 h-7 text-blue-600">
+                            <path
+                                d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                            </path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                    </div>
+                    <p class="text-gray-400 font-medium text-center mb-1">123 Medical Center Drive <br> Suite 400, New
+                        York, NY 10001</p>
+                    <a href="#" class="text-blue-600 font-medium">
+                        Get Directions →
+                    </a>
+                </div>
+                <div class="w-full rounded-2xl bg-white p-8 flex flex-col justify-center items-center">
+                    <div class="p-3.5 rounded-full bg-green-200 felx items-center justify-center mb-10">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="clock"
+                            aria-hidden="true" class="w-7 h-7 text-green-600">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M12 6v6l4 2"></path>
+                        </svg>
+                    </div>
+                    <p class="text-gray-400 font-medium text-center mb-1">Monday – Friday: <strong>8:00 AM – 8:00
+                            PM</strong> <br> Saturday: <strong>9:00 AM – 5:00 PM</strong></p>
+                    <p class="text-gray-400">Sunday: <span class="text-red-600">Emergency Only</span></p>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div
+                class="flex flex-col lg:flex-row justify-between gap-5 py-6 px-4 lg:px-15 bg-linear-to-r from-red-900 via-red-500 to-red-900">
+                <div class="flex gap-2 items-center justify-center text-white">
+                    <div class="rounded-full bg-white/15 text-white p-3 animate-pulse">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="phone-call"
+                            aria-hidden="true" class="w-6 h-6 text-white">
+                            <path d="M13 2a9 9 0 0 1 9 9"></path>
+                            <path d="M13 6a5 5 0 0 1 5 5"></path>
+                            <path
+                                d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384">
+                            </path>
+                        </svg>
+                    </div>
+                    <div class="text">
+                        <h2 class="font-bold text-xl">Cardiac Emergency? Call Us Now</h2>
+                        <p class="text-[14px]">Our emergency team responds within minutes, 24 hours a day.</p>
+                    </div>
+                </div>
+                <div class="flex gap-3 items-center justify-center">
+                    <a href="tel:+1 (800)"
+                        class="flex gap-2 items-center justify-center bg-white text-red-500 py-2.5 px-4.5 rounded-lg text-sm font-medium">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="phone"
+                            aria-hidden="true" class="w-4 h-4">
+                            <path
+                                d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384">
+                            </path>
+                        </svg>
+                        +1 (800) CARDIO
+                    </a>
+                    <a href="mailto:sadeequllahdev@gmail.com"
+                        class="py-2 rounded-lg px-5 bg-white/20 outline-1 outline-gray-400/80 text-white flex gap-2 items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="mail" aria-hidden="true" class="lucide lucide-mail w-4 h-4">
+                            <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                        </svg>
+                        Email Us
+                    </a>
+                </div>
+            </div>
+            <div class="w-full overflow-hidden border-b border-white/5">
+                <svg viewBox="0 0 1440 40" preserveAspectRatio="none" class="w-full h-10" fill="none">
+                    <path
+                        d="M0,20 L200,20 L240,20 L255,4 L265,36 L272,2 L282,38 L292,20 L500,20 L540,20 L555,4 L565,36 L572,2 L582,38 L592,20 L800,20 L840,20 L855,4 L865,36 L872,2 L882,38 L892,20 L1100,20 L1140,20 L1155,4 L1165,36 L1172,2 L1182,38 L1192,20 L1440,20"
+                        stroke="#DC2626" stroke-width="1.5" stroke-opacity="0.5"></path>
+                </svg>
+            </div>
+        </section>
+    </main>
+
+    <footer class="px-4 lg:px-13 pt-13 pb-3 bg-slate-950">
+        <section class="py-7 flex flex-col gap-5 lg:flex-row justify-between items-start border-b border-slate-700">
+            <div class="flex flex-col gap-5">
+                <div class="flex gap-3 items-center">
+                    <div class="bg-red-500 rounded-lg p-2.5 flex items-center justify-center">
+                        <svg class="size-6" viewBox="0 0 24 24" fill="white">
+                            <path
+                                d="M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402z">
+                            </path>
+                        </svg>
+                    </div>
+                    <div class="text">
+                        <h2 class="text-2xl font-medium text-white">CardioCare</h2>
+                        <p class="text-red-500 font-bold uppercase text-xs tracking-wider">Heart Specialists</p>
+                    </div>
+                </div>
+                <p class="text-slate-500  max-w-lg">CardioCare is a premier cardiology clinic dedicated to delivering
+                    world-class heart care with
+                    compassion. Since 2003, we've been the most trusted cardiac practice in the region, combining
+                    advanced technology with a patient-first philosophy.
+                </p>
+                <div class="flex flex-wrap gap-3.5 items-center max-w-xl">
+                    <div
+                        class="flex gap-2 items-center justify-center rounded-lg px-4 py-2.5 bg-slate-800 outline-1 outline-slate-600 w-max">
+                        <div class="bg-red-600/20 p-1.5 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" data-lucide="award" aria-hidden="true"
+                                class="lucide lucide-award w-3.5 h-3.5 text-red-400">
+                                <path
+                                    d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526">
+                                </path>
+                                <circle cx="12" cy="8" r="6"></circle>
+                            </svg>
+                        </div>
+                        <span class="text-xs text-white font-medium">FACC Certified</span>
+                    </div>
+                    <div
+                        class="flex gap-2 items-center justify-center rounded-lg px-4 py-2.5 bg-slate-800 outline-1 outline-slate-600 w-max">
+                        <div class="bg-blue-600/20 p-1.5 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                data-lucide="shield-check" aria-hidden="true" class="size-3.5 text-blue-400">
+                                <path
+                                    d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z">
+                                </path>
+                                <path d="m9 12 2 2 4-4"></path>
+                            </svg>
+                        </div>
+                        <span class="text-xs text-white font-medium">HIPAA Compliant</span>
+                    </div>
+                    <div
+                        class="flex gap-2 items-center justify-center rounded-lg px-4 py-2.5 bg-slate-800 outline-1 outline-slate-600 w-max">
+                        <div class="bg-green-600/20 p-1.5 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                data-lucide="star" aria-hidden="true" class="size-3.5 text-green-400">
+                                <path
+                                    d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z">
+                                </path>
+                            </svg>
+                        </div>
+                        <span class="text-xs text-white font-medium">Top Rated 2024</span>
+                    </div>
+                    <div
+                        class="flex gap-2 items-center justify-center rounded-lg px-4 py-2.5 bg-slate-800 outline-1 outline-slate-600 w-max">
+                        <div class="bg-yellow-600/20 p-1.5 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                data-lucide="heart" aria-hidden="true" class="size-3.5 text-yellow-400">
+                                <path
+                                    d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5">
+                                </path>
+                            </svg>
+                        </div>
+                        <span class="text-xs text-white font-medium">AHA Member</span>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <p class="text-slate-700 text-xs">Follow Us:</p>
+                    <ul class="flex gap-2 items-center">
+                        <li>
+                            <a href="#" class="bg-blue-500 rounded-full p-2.5 flex items-center">
+                                <svg class="size-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z">
+                                    </path>
+                                </svg>
+                            </a>
+                        </li>
+                        <li><a href=""
+                                class="bg-linear-to-tr from-yellow-500 from-20% to-pink-500 to-50% rounded-full p-2.5 flex items-center">
+                                <svg class="size-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z">
+                                    </path>
+                                </svg>
+                            </a></li>
+                        <li><a href="" class="bg-blue-600 rounded-full p-2.5 flex items-center">
+                                <svg class="size-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z">
+                                    </path>
+                                </svg>
+                            </a></li>
+                        <li><a href="" class="bg-red-600 rounded-full p-2.5 flex items-center">
+                                <svg class="size-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z">
+                                    </path>
+                                </svg>
+                            </a></li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                class="flex flex-col gap-3 max-w-xl p-6 rounded-xl bg-linear-to-br from-red-950/50 to-slate-950 outline-1 outline-red-600/40">
+                <div class="flex gap-3 items-center">
+                    <div class="bg-red-500 rounded-lg p-2.5">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="mail-check" aria-hidden="true"
+                            class="lucide lucide-mail-check w-5 h-5 text-white">
+                            <path d="M22 13V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h8"></path>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                            <path d="m16 19 2 2 4-4"></path>
+                        </svg>
+                    </div>
+                    <div class="text">
+                        <h2 class="text-white text-xl font-bold">Heart Health Newsletter</h2>
+                        <p class="text-slate-500 text-sm">Join 12,000+ subscribers</p>
+                    </div>
+                </div>
+                <p class="text-slate-500 text-sm">Get weekly tips on heart health, cardiology news, treatment
+                    breakthroughs, and
+                    clinic updates
+                    delivered right to your inbox.
+                </p>
+                <div class="w-full">
+                    <form class="w-full max-w-lg flex flex-col md:flex-row gap-2 items-center" action="#" method="post">
+                        <input class="w-full py-2.5 px-3.5 text-slate-300 bg-slate-700/50 border border-gray-700 rounded-lg transition-all duration-200
+                        focus:outline-hidden
+                        focus:ring-1 
+                        focus:ring-red-500+
+                        focus:shadow-[0_0_15px_rgba(239,68,68,0.35)]" type="email" name="email" id="email"
+                            placeholder="Enter your email address">
+                        <button type="submit"
+                            class="flex gap-2 hover:btn-shadow hover:-translate-y-0.5 transition-transform cursor-pointer items-center justify-center bg-red-700 text-white rounded-lg py-2.5 px-3.5">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                data-lucide="send" aria-hidden="true" class="w-4 h-4">
+                                <path
+                                    d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z">
+                                </path>
+                                <path d="M20.7 3.3 9.34 14.66"></path>
+                            </svg>
+                            Subscribe
+                        </button>
+                    </form>
+                </div>
+                <div class="flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="lock"
+                        aria-hidden="true" class="w-3.5 h-3.5 text-slate-500">
+                        <rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
+                    <p class="text-slate-500 text-sm">Your privacy is protected. Unsubscribe anytime. No spam.</p>
+                </div>
+            </div>
+        </section>
+        <section class="py-7 border-b border-slate-700">
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 justify-center lg:max-w-7xl">
+                <!-- COLUMN 1: Medical Services -->
+                <div class="text-sm">
+                    <h3
+                        class="text-white py-3 text-[15px] relative font-medium before:w-1 before:h-4 before:content-[''] before:block before:absolute before:-left-2.5 before:top-3.5 before:rounded-2xl before:bg-red-500">
+                        Medical Services</h3>
+                    <ul class="flex flex-col text-sm gap-2 mt-2">
+                        <li>
+                            <a href="#"
+                                class="group flex items-center gap-2 hover:text-red-500 transition-colors text-slate-400 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true"
+                                    class="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-red-500 shrink-0">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                                Heart Consultation
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="group flex items-center gap-2 hover:text-red-500 transition-colors text-slate-400 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true"
+                                    class="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-red-500 shrink-0">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                                ECG & Diagnostics
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="group flex items-center gap-2 hover:text-red-500 transition-colors text-slate-400 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true"
+                                    class="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-red-500 shrink-0">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                                Hypertension Care
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="group flex items-center gap-2 hover:text-red-500 transition-colors text-slate-400 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true"
+                                    class="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-red-500 shrink-0">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                                Cardiac Rehab
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="group flex items-center gap-2 hover:text-red-500 transition-colors text-slate-400 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true"
+                                    class="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-red-500 shrink-0">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                                Preventive Care
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="group flex items-center gap-2 hover:text-red-500 transition-colors text-slate-400 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true"
+                                    class="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-red-500 shrink-0">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                                Emergency Care
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="group flex items-center gap-2 hover:text-red-500 transition-colors text-slate-400 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true"
+                                    class="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-red-500 shrink-0">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                                Electrophysiology
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <!-- COLUMN 2: Patient Resources -->
+                <div class="text-sm">
+                    <h3
+                        class="text-white text-[15px] py-3 relative font-medium before:w-1 before:h-4 before:content-[''] before:block before:absolute before:-left-2.5 before:top-3.5 before:rounded-2xl before:bg-blue-500">
+                        Patient Resources</h3>
+                    <ul class="flex flex-col gap-2 mt-2">
+                        <li>
+                            <a href="#"
+                                class="group flex items-center gap-2 hover:text-blue-500 transition-colors text-slate-400 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true"
+                                    class="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-blue-500 shrink-0">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                                Book Appointment
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="group flex items-center gap-2 hover:text-blue-500 transition-colors text-slate-400 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true"
+                                    class="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-blue-500 shrink-0">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                                Patient Portal
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="group flex items-center gap-2 hover:text-blue-500 transition-colors text-slate-400 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true"
+                                    class="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-blue-500 shrink-0">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                                Telehealth
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="group flex items-center gap-2 hover:text-blue-500 transition-colors text-slate-400 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true"
+                                    class="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-blue-500 shrink-0">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                                Patient FAQ
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="group flex items-center gap-2 hover:text-blue-500 transition-colors text-slate-400 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true"
+                                    class="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-blue-500 shrink-0">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                                Insurance Info
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="group flex items-center gap-2 hover:text-blue-500 transition-colors text-slate-400 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true"
+                                    class="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-blue-500 shrink-0">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                                Medical Records
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="group flex items-center gap-2 hover:text-blue-500 transition-colors text-slate-400 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true"
+                                    class="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-blue-500 shrink-0">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                                Billing & Payments
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <!-- COLUMN 3: Quick Links -->
+                <div class="text-sm">
+                    <h3
+                        class="text-white text-[15px] py-3 relative font-medium before:w-1 before:h-4 before:content-[''] before:block before:absolute before:-left-2.5 before:top-3.5 before:rounded-2xl before:bg-green-500">
+                        Quick Links</h3>
+                    <ul class="flex flex-col gap-2 mt-2">
+                        <li>
+                            <a href="#"
+                                class="group flex items-center gap-2 hover:text-green-500 transition-colors text-slate-400 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true"
+                                    class="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-green-500 shrink-0">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                                About Doctor
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="group flex items-center gap-2 hover:text-green-500 transition-colors text-slate-400 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true"
+                                    class="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-green-500 shrink-0">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                                Departments
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="group flex items-center gap-2 hover:text-green-500 transition-colors text-slate-400 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true"
+                                    class="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-green-500 shrink-0">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                                Health Blog
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="group flex items-center gap-2 hover:text-green-500 transition-colors text-slate-400 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true"
+                                    class="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-green-500 shrink-0">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                                Careers
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="group flex items-center gap-2 hover:text-green-500 transition-colors text-slate-400 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true"
+                                    class="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-green-500 shrink-0">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                                Research
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="group flex items-center gap-2 hover:text-green-500 transition-colors text-slate-400 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true"
+                                    class="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-green-500 shrink-0">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                                Contact Us
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="group flex items-center gap-2 hover:text-green-500 transition-colors text-slate-400 py-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="chevron-right" aria-hidden="true"
+                                    class="w-3.5 h-3.5 opacity-0 group-hover:opacity-100 transition-opacity text-green-500 shrink-0">
+                                    <path d="m9 18 6-6-6-6"></path>
+                                </svg>
+                                Sitemap
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="text-sm flex flex-col gap-2 max-w-52">
+                    <h3
+                        class="text-white py-3 text-[15px] relative font-medium before:w-1 before:h-4 before:content-[''] before:block before:absolute before:-left-2.5 before:top-3.5 before:rounded-2xl before:bg-yellow-500">
+                        Working Hours
+                    </h3>
+                    <ul class="flex flex-col gap-2.5 text-sm">
+
+                        <!-- Monday -->
+                        <li class="flex justify-between items-center  text-slate-400">
+                            <span class="text-slate-400">Monday</span>
+                            <span class="text-white text-sm">8AM – 8PM</span>
+                        </li>
+
+                        <!-- Tuesday -->
+                        <li class="flex justify-between items-center  text-slate-400">
+                            <span class="text-slate-400">Tuesday</span>
+                            <span class="text-white">8AM – 8PM</span>
+                        </li>
+
+                        <!-- Wednesday -->
+                        <li class="flex justify-between items-center  text-slate-400">
+                            <span class="text-slate-400">Wednesday</span>
+                            <span class="text-white">8AM – 8PM</span>
+                        </li>
+
+                        <!-- Thursday -->
+                        <li class="flex justify-between items-center  text-slate-400">
+                            <span class="text-slate-400">Thursday</span>
+                            <span class="text-white">8AM – 8PM</span>
+                        </li>
+
+                        <!-- Friday -->
+                        <li class="flex justify-between items-center  text-slate-400">
+                            <span class="text-slate-400">Friday</span>
+                            <span class="text-white">8AM – 6PM</span>
+                        </li>
+
+                        <!-- Saturday -->
+                        <li class="flex justify-between items-center  text-slate-400">
+                            <span class="text-slate-400">Saturday</span>
+                            <span class="text-white">9AM – 5PM</span>
+                        </li>
+
+                        <!-- Sunday -->
+                        <li class="flex justify-between items-center text-slate-400">
+                            <span class="text-slate-400">Sunday</span>
+                            <span class="text-red-500 font-semibold">Emergency Only</span>
+                        </li>
+                    </ul>
+                    <div
+                        class="flex gap-2 items-center text-sm p-2 bg-green-800/40 rounded-lg outline outline-green-800">
+                        <span class="h-2 w-2 rounded-full bg-green-500"></span>
+                        <p class="text-green-500 font-medium">Currently Open</p>
+                    </div>
+                </div>
+                <div class="">
+                    <h3
+                        class="text-white py-3 text-[15px] relative font-medium before:w-1 before:h-4 before:content-[''] before:block before:absolute before:-left-2.5 before:top-3.5 before:rounded-2xl before:bg-red-500">
+                        Contact Info
+                    </h3>
+                    <ul class="flex flex-col gap-3.5 mt-2">
+                        <li class="flex gap-2 items-center text-sm">
+                            <div class="rounded-lg bg-red-500/20 p-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="map-pin" aria-hidden="true"
+                                    class="w-4 h-4 text-red-400">
+                                    <path
+                                        d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                                    </path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <div class="text">
+                                <div class="text-white">Our Location</div>
+                                <div class="text-slate-500">123 Medical Center Dr, <br> Suite 400, New York, NY
+                                    10001
+                                </div>
+                            </div>
+                        </li>
+                        <li class="flex gap-2 items-center text-sm">
+                            <div class="rounded-lg bg-red-500/20 p-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="phone" aria-hidden="true"
+                                    class="w-4 h-4 text-red-400">
+                                    <path
+                                        d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384">
+                                    </path>
+                                </svg>
+                            </div>
+                            <div class="text">
+                                <div class="text-white">Phone</div>
+                                <div class="text-slate-500">+1 (800) CARDIO <br> +1 (212) 555-0123</div>
+                            </div>
+                        </li>
+                        <li class="flex gap-2 items-center text-sm">
+                            <div class="rounded-lg bg-red-500/20 p-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="mail" aria-hidden="true"
+                                    class="w-4 h-4 text-red-400">
+                                    <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                </svg>
+                            </div>
+                            <div class="text">
+                                <div class="text-white">Email</div>
+                                <div class="text-slate-500">care@cardiocare.com <br> appointments@cardiocare.com
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="py-7 border-b border-slate-700">
+            <div class="flex justify-between">
+                <h3
+                    class="text-white text-[15px] py-3 relative font-medium before:w-1 before:h-4 before:content-[''] before:block before:absolute before:-left-2.5 before:top-3.5 before:rounded-2xl before:bg-red-500">
+                    Gallery — Our Clinic & Team
+                </h3>
+                <a href="#" class="text-sm text-red-400 flex items-center gap-2">View all
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right"
+                        aria-hidden="true" class="w-3.5 h-3.5">
+                        <path d="M5 12h14"></path>
+                        <path d="m12 5 7 7-7 7"></path>
+                    </svg>
+                </a>
+            </div>
+            <div class="grid grid-cols-3 lg:grid-cols-6 gap-2 w-full">
+                <a href="#" class="relative overflow-hidden rounded-xl group inline-block">
+                    <img src="./src/img/team-members/memb-1.webp" alt="person-typing"
+                        class="rounded-xl transition-transform duration-400 group-hover:scale-108">
+                    <div class="absolute inset-0 flex items-center justify-center group-hover:bg-red-500/25">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zoom-in"
+                            aria-hidden="true"
+                            class="w-5 h-5 text-white opacity-0 group-hover:opacity-100 transition-opacity">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" x2="16.65" y1="21" y2="16.65"></line>
+                            <line x1="11" x2="11" y1="8" y2="14"></line>
+                            <line x1="8" x2="14" y1="11" y2="11"></line>
+                        </svg>
+                    </div>
+                </a>
+                <a href="#" class="relative overflow-hidden rounded-xl group inline-block">
+                    <img src="./src/img/team-members/memb-2.webp" alt="person-typing"
+                        class="rounded-xl transition-transform duration-400 group-hover:scale-108">
+                    <div class="absolute inset-0 flex items-center justify-center group-hover:bg-red-500/25">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zoom-in"
+                            aria-hidden="true"
+                            class="w-5 h-5 text-white opacity-0 group-hover:opacity-100 transition-opacity">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" x2="16.65" y1="21" y2="16.65"></line>
+                            <line x1="11" x2="11" y1="8" y2="14"></line>
+                            <line x1="8" x2="14" y1="11" y2="11"></line>
+                        </svg>
+                    </div>
+                </a>
+                <a href="#" class="relative overflow-hidden rounded-xl group inline-block">
+                    <img src="./src/img/team-members/memb-3.webp" alt="person-typing"
+                        class="rounded-xl transition-transform duration-400 group-hover:scale-108">
+                    <div class="absolute inset-0 flex items-center justify-center group-hover:bg-red-500/25">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zoom-in"
+                            aria-hidden="true"
+                            class="w-5 h-5 text-white opacity-0 group-hover:opacity-100 transition-opacity">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" x2="16.65" y1="21" y2="16.65"></line>
+                            <line x1="11" x2="11" y1="8" y2="14"></line>
+                            <line x1="8" x2="14" y1="11" y2="11"></line>
+                        </svg>
+                    </div>
+                </a>
+                <a href="#" class="relative overflow-hidden rounded-xl group inline-block">
+                    <img src="./src/img/team-members/memb-4.webp" alt="person-typing"
+                        class="rounded-xl transition-transform duration-400 group-hover:scale-108">
+                    <div class="absolute inset-0 flex items-center justify-center group-hover:bg-red-500/25">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zoom-in"
+                            aria-hidden="true"
+                            class="w-5 h-5 text-white opacity-0 group-hover:opacity-100 transition-opacity">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" x2="16.65" y1="21" y2="16.65"></line>
+                            <line x1="11" x2="11" y1="8" y2="14"></line>
+                            <line x1="8" x2="14" y1="11" y2="11"></line>
+                        </svg>
+                    </div>
+                </a>
+                <a href="#" class="relative overflow-hidden rounded-xl group inline-block">
+                    <img src="./src/img/team-members/memb-5.webp" alt="person-typing"
+                        class="rounded-xl transition-transform duration-400 group-hover:scale-108">
+                    <div class="absolute inset-0 flex items-center justify-center group-hover:bg-red-500/25">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zoom-in"
+                            aria-hidden="true"
+                            class="w-5 h-5 text-white opacity-0 group-hover:opacity-100 transition-opacity">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" x2="16.65" y1="21" y2="16.65"></line>
+                            <line x1="11" x2="11" y1="8" y2="14"></line>
+                            <line x1="8" x2="14" y1="11" y2="11"></line>
+                        </svg>
+                    </div>
+                </a>
+                <a href="#" class="relative overflow-hidden rounded-xl group inline-block">
+                    <img src="./src/img/team-members/memb-6.webp" alt="person-typing"
+                        class="rounded-xl transition-transform duration-400 group-hover:scale-108">
+                    <div class="absolute inset-0 flex items-center justify-center group-hover:bg-red-500/25">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zoom-in"
+                            aria-hidden="true"
+                            class="w-5 h-5 text-white opacity-0 group-hover:opacity-100 transition-opacity">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" x2="16.65" y1="21" y2="16.65"></line>
+                            <line x1="11" x2="11" y1="8" y2="14"></line>
+                            <line x1="8" x2="14" y1="11" y2="11"></line>
+                        </svg>
+                    </div>
+                </a>
+            </div>
+        </section>
+        <section class="grid md:grid-cols-2 gap-10 w-full py-7 border-b border-slate-700">
+            <div class="flex flex-col gap-2 items-start">
+                <h2
+                    class="text-white text-sm py-3 relative font-medium before:w-1 before:h-4 before:content-[''] before:block before:absolute before:-left-2.5 before:top-3.5 before:rounded-2xl before:bg-yellow-500">
+                    Accreditations & Awards
+                </h2>
+                <div class="grid full md:grid-cols-2 gap-3 lg:max-w-3xl w-full">
+                    <div
+                        class="flex gap-3 items-center rounded-xl bg-gray-900 outline outline-slate-700 p-3 lg:max-w-2xs">
+                        <div class="bg-yellow-600/20 rounded-lg p-3 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                data-lucide="award" aria-hidden="true" class="w-5 h-5 text-yellow-400">
+                                <path
+                                    d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526">
+                                </path>
+                                <circle cx="12" cy="8" r="6"></circle>
+                            </svg>
+                        </div>
+                        <div class="text-sm">
+                            <h3 class="text-white">Best Cardiac Clinic</h3>
+                            <p class="text-slate-400">NY Health Awards 2024</p>
+                        </div>
+                    </div>
+                    <div
+                        class="flex gap-3 items-center rounded-xl bg-gray-900 outline outline-slate-700 p-3 lg:max-w-2xs">
+                        <div class="bg-blue-600/20 rounded-lg p-3 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                data-lucide="shield-check" aria-hidden="true" class="w-5 h-5 text-blue-400">
+                                <path
+                                    d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z">
+                                </path>
+                                <path d="m9 12 2 2 4-4"></path>
+                            </svg>
+                        </div>
+                        <div class="text-sm">
+                            <h3 class="text-white">JCAHO Accredited</h3>
+                            <p class="text-slate-400">Joint Commission 2024</p>
+                        </div>
+                    </div>
+                    <div
+                        class="flex gap-3 items-center rounded-xl bg-gray-900 outline outline-slate-700 p-3 lg:max-w-2xs">
+                        <div class="bg-red-600/20 rounded-lg p-3 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                data-lucide="heart" aria-hidden="true" class="w-5 h-5 text-red-400">
+                                <path
+                                    d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5">
+                                </path>
+                            </svg>
+                        </div>
+                        <div class="text-sm">
+                            <h3 class="text-white">AHA Gold Plu</h3>
+                            <p class="text-slate-400">Heart Care Quality 2024</p>
+                        </div>
+                    </div>
+                    <div
+                        class="flex gap-3 items-center rounded-xl bg-gray-900 outline outline-slate-700 p-3 lg:max-w-2xs">
+                        <div class="bg-green-600/20 rounded-lg p-3 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                data-lucide="star" aria-hidden="true" class="w-5 h-5 text-green-400">
+                                <path
+                                    d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z">
+                                </path>
+                            </svg>
+                        </div>
+                        <div class="text-sm">
+                            <h3 class="text-white">US News Top Rated</h3>
+                            <p class="text-slate-400">Top 10 Cardiologists 2024</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col gap-2 w-full">
+                <h2
+                    class="text-white text-sm py-3 relative font-medium before:w-1 before:h-4 before:content-[''] before:block before:absolute before:-left-2.5 before:top-3.5 before:rounded-2xl before:bg-blue-500">
+                    Accreditations & Awards
+                </h2>
+                <div class="flex flex-col gap-4 w-full">
+                    <a href="#"
+                        class="flex gap-2 rounded-xl group hover:bg-gray-800 bg-gray-900 outline outline-slate-700 p-3">
+                        <img src="./src/img/article-images/article-1" alt="heart-img" class="rounded-xl h-14 w-14">
+                        <div class="text-sm">
+                            <h3 class="text-white group-hover:text-red-400">10 Early Warning Signs of Heart Disease You
+                                Shouldn't Ignore</h3>
+                            <div class="flex gap-1 text-slate-500 items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="calendar" aria-hidden="true" class="w-3 h-3">
+                                    <path d="M8 2v3"></path>
+                                    <path d="M16 2v3"></path>
+                                    <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                                    <path d="M3 9h18"></path>
+                                </svg>
+                                May 15, 2026
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#"
+                        class="flex gap-2 rounded-xl group hover:bg-gray-800 bg-gray-900 outline outline-slate-700 p-3">
+                        <img src="./src/img/article-images/article-2" alt="heart-img" class="rounded-xl h-14 w-14">
+                        <div class="text-sm">
+                            <h3 class="text-white group-hover:text-red-400">How to Lower Your Blood Pressure Naturally
+                            </h3>
+                            <div class="flex gap-1 text-slate-500 items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="calendar" aria-hidden="true" class="w-3 h-3">
+                                    <path d="M8 2v3"></path>
+                                    <path d="M16 2v3"></path>
+                                    <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                                    <path d="M3 9h18"></path>
+                                </svg>
+                                May 15, 2026
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#"
+                        class="flex gap-2 rounded-xl group hover:bg-gray-800 bg-gray-900 outline outline-slate-700 p-3">
+                        <img src="./src/img/article-images/article-3" alt="heart-img" class="rounded-xl h-14 w-14">
+                        <div class="text-sm">
+                            <h3 class="text-white group-hover:text-red-400">The Mediterranean Diet & Heart Health: What
+                                the Science Says</h3>
+                            <div class="flex gap-1 text-slate-500 items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" data-lucide="calendar" aria-hidden="true" class="w-3 h-3">
+                                    <path d="M8 2v3"></path>
+                                    <path d="M16 2v3"></path>
+                                    <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                                    <path d="M3 9h18"></path>
+                                </svg>
+                                April 10, 2026
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="py-7 grid md:grid-cols-2 lg:grid-cols-3 justify-between gap-5 items-center">
+            <div class="text-slate-400 text-center">
+                <p class="text-sm">&copy; 2026 <span class="text-white/80 font-medium">CardioCare</span>. All
+                    rights reserved by <a href="#" class="text-white/80 font-medium">K29Solutions</a>. Designed for <br>
+                    healthcare
+                    professionals • Distributed by <a href="#" class="text-white/80 font-medium">ThemeWagon</a>.
+                </p>
+                <p class="text-xs">This website is for informational purposes only and does not constitute medical
+                    advice.
+                </p>
+            </div>
+            <div class="text-slate-400 text-sm grid grid-cols-3 justify-center items-center gap-2">
+                <a href="#" class="hover:text-red-400">Privacy Policy</a>
+                <a href="#" class="hover:text-red-400">Terms of Service</a>
+                <a href="#" class="hover:text-red-400">FAQs</a>
+                <a href="#" class="hover:text-red-400">Accessibility</a>
+                <a href="#" class="hover:text-red-400">Cookie Policy</a>
+                <a href="#" class="hover:text-red-400">Sitemap</a>
+            </div>
+            <div class="flex gap-2 items-center text-slate-400 text-sm">
+                <span>Insurance:</span>
+                <span class="rounded-sm outline outline-slate-700 bg-slate-800 py-0.5 px-2">Medicare</span>
+                <span class="rounded-sm outline outline-slate-700 bg-slate-800 py-0.5 px-2">Aetna</span>
+                <span class="rounded-sm outline outline-slate-700 bg-slate-800 py-0.5 px-2">BCBS</span>
+                <span class="rounded-sm outline outline-slate-700 bg-slate-800 py-0.5 px-2">+more</span>
+            </div>
+        </section>
+    </footer>
+    <a id="scroll-btn" href="#"
+        class="p-3.5 hidden rounded-full cursor-pointer bg-red-800 shadow-[0_0_20px_rgba(239,68,68,0.40)] items-center justify-center fixed z-2 bottom-7 right-7">
+        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"
+            stroke-linejoin="round" class="size-5">
+            <path
+                d="M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402z"
+                fill="white" stroke="none"></path>
+        </svg>
+    </a>
+    <div class="bg-white w-full p-3 hidden max-sm:fixed max-sm:flex max-sm:bottom-0">
+        <a href="#book-appointment" class="prim-Button hover:btn-shadow w-full justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                data-lucide="calendar-plus" aria-hidden="true" class="lucide lucide-calendar-plus w-5 h-5">
+                <path d="M16 18h6"></path>
+                <path d="M16 2v3"></path>
+                <path d="M19 15v6"></path>
+                <path d="M21 11.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h8.3"></path>
+                <path d="M3 9h18"></path>
+                <path d="M8 2v3"></path>
+            </svg>
+            <span class="text-small-text font-bold">Book Appointment Now</span>
+        </a>
+    </div>
+    <script src="./src/script.js"></script>
+</body>
+
+</html>
