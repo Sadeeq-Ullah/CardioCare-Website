@@ -15,7 +15,7 @@
   </table>
 </div>
 
-A responsive cardiology clinic landing page built with **HTML**, **Tailwind CSS v4**, and **vanilla JavaScript**. This learning project brings together a polished healthcare layout, responsive sections, and lightweight interactive controls.
+A responsive single-page cardiology clinic website built with **HTML**, **Tailwind CSS v4**, and **vanilla JavaScript**. This learning project brings together a polished healthcare layout, responsive sections, and lightweight interactive controls.
 
 ## 🚀 Live Demo
 
