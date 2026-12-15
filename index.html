@@ -2,23 +2,20 @@
 <html lang="en" class="overflow-x-hidden scroll-smooth">
 
 <head>
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght,GRAD@0,17..18,400..700,111;1,17..18,400..700,111&family=Outfit:wght@100..900&display=swap"
-        rel="stylesheet">
     <meta charset="UTF-8">
-
-    <!-- Meta Data -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- Source Files -->
-    <link rel="stylesheet" href="./src/output.css">
     <title>CardioCare – Expert Heart Care for a Healthier Life</title>
+    <meta name="description"
+        content="CardioCare offers expert cardiology, heart diagnostics, preventive care, and personalized treatment from an experienced cardiac care team.">
+    <meta name="theme-color" content="#020617">
+    <link rel="shortcut icon" href="./src/img/image.png" type="image/x-icon">
+
+    <!-- Add the real favicon and Apple touch icon assets when they are available. -->
+    <link rel="stylesheet" href="./src/output.css">
 </head>
 
-<body class="bg-slate-950 overflow-x-hidden">
+<body id="top" class="bg-slate-950 overflow-x-hidden">
+    <!-- Header: emergency details, brand identity, navigation, and appointment actions. -->
     <header>
         <div class="flex justify-between max-sm:items-center px-6 py-2.5 max-sm:flex-col">
             <div class="flex items-center gap-3">
@@ -29,8 +26,10 @@
                     </path>
                 </svg>
                 <p class="text-red-500 text-sm font-bold">24/7 Emergency:</p>
-                <span class="text-small-text text-white">+1 (800) CARDIO</span>
-                <span class="text-small-text hidden lg:block text-gray-400">| care@cardiocare.com</span>
+                <a href="tel:+12125550123" aria-label="Call the clinic at +1 (212) 555-0123"
+                    class="text-small-text text-white">+1 (800) CARDIO</a>
+                <span class="text-small-text hidden lg:block text-gray-400">| <a
+                        href="mailto:care@cardiocare.com">care@cardiocare.com</a></span>
             </div>
             <div class="flex items-center gap-3">
                 <span class="text-xs text-gray-400">Mon–Sat: 8AM – 8PM</span>
@@ -52,16 +51,20 @@
                     </div>
                 </div>
             </div>
-            <nav class="lg:flex hidden gap-8 font-bold items-center text-small-text">
-                <a class="relative group py-1" href="">Home<span class="navun-anims group-hover:w-full"></span></a>
-                <a class="relative group py-1" href="">About<span class="group-hover:w-full navun-anims"></span></a>
-                <a class="relative group py-1" href="">Services<span class="group-hover:w-full navun-anims"></span></a>
-                <a class="relative group py-1" href="">Departments<span
+            <nav aria-label="Primary navigation" class="lg:flex hidden gap-8 font-bold items-center text-small-text">
+                <a class="relative group py-1" href="#top">Home<span class="navun-anims group-hover:w-full"></span></a>
+                <a class="relative group py-1" href="#about">About<span
                         class="group-hover:w-full navun-anims"></span></a>
-                <a class="relative group py-1" href="">Appointments<span
+                <a class="relative group py-1" href="#services">Services<span
                         class="group-hover:w-full navun-anims"></span></a>
-                <a class="relative group py-1" href="">Blog<span class="group-hover:w-full navun-anims"></span></a>
-                <a class="relative group py-1" href="">Contact<span class="group-hover:w-full navun-anims"></span></a>
+                <a class="relative group py-1" href="#departments">Departments<span
+                        class="group-hover:w-full navun-anims"></span></a>
+                <a class="relative group py-1" href="#book-appointment">Appointments<span
+                        class="group-hover:w-full navun-anims"></span></a>
+                <a class="relative group py-1" href="#health-blog">Blog<span
+                        class="group-hover:w-full navun-anims"></span></a>
+                <a class="relative group py-1" href="#contact">Contact<span
+                        class="group-hover:w-full navun-anims"></span></a>
             </nav>
 
             <!-- Mobile Layout -->
@@ -76,7 +79,8 @@
                     </svg>
                     <span class="text-small-text font-bold">Book Appointment</span>
                 </a>
-                <button id="hamberger-btn" class="lg:hidden p-2 text-slate-600 hover:text-white">
+                <button type="button" id="hamberger-btn" aria-controls="mobile-nav-menu" aria-expanded="false"
+                    aria-label="Open mobile navigation" class="lg:hidden p-2 text-slate-600 hover:text-white">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
                         stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
                         data-lucide="menu" aria-hidden="true" class="lucide lucide-menu w-6 h-6" id="menu-open">
@@ -88,30 +92,37 @@
             </div>
         </div>
         <div id="mobile-nav-menu" class="bg-slate-900 relative hidden flex-col gap-5 lg:hidden text-white p-7">
-            <nav id="mobile-nav" class="bg-slate-900 flex flex-col gap-6 font-medium">
-                <a class="relative group py-1" href="">Home<span class="navun-anims group-hover:w-full"></span></a>
-                <a class="relative group py-1" href="">About<span class="group-hover:w-full navun-anims"></span></a>
-                <a class="relative group py-1" href="">Services<span class="group-hover:w-full navun-anims"></span></a>
-                <a class="relative group py-1" href="">Departments<span
+            <nav id="mobile-nav" aria-label="Mobile navigation" class="bg-slate-900 flex flex-col gap-6 font-medium">
+                <a class="relative group py-1" href="#top">Home<span class="navun-anims group-hover:w-full"></span></a>
+                <a class="relative group py-1" href="#about">About<span
                         class="group-hover:w-full navun-anims"></span></a>
-                <a class="relative group py-1" href="">Appointments<span
+                <a class="relative group py-1" href="#services">Services<span
                         class="group-hover:w-full navun-anims"></span></a>
-                <a class="relative group py-1" href="">Blog<span class="group-hover:w-full navun-anims"></span></a>
-                <a class="relative group py-1" href="">Contact<span class="group-hover:w-full navun-anims"></span></a>
+                <a class="relative group py-1" href="#departments">Departments<span
+                        class="group-hover:w-full navun-anims"></span></a>
+                <a class="relative group py-1" href="#book-appointment">Appointments<span
+                        class="group-hover:w-full navun-anims"></span></a>
+                <a class="relative group py-1" href="#health-blog">Blog<span
+                        class="group-hover:w-full navun-anims"></span></a>
+                <a class="relative group py-1" href="#contact">Contact<span
+                        class="group-hover:w-full navun-anims"></span></a>
             </nav>
             <a href="#book-appointment" class="prim-Button justify-center text-center">
                 <span class="text-small-text font-bold">Book Appointment</span>
             </a>
-            <div id="cross-sign" class="absolute top-4 right-6">
-                <svg xmlns="http://w3.org" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-5.5">
+            <button type="button" id="cross-sign" aria-label="Close mobile navigation"
+                class="absolute top-4 right-6 bg-transparent border-0 p-0 cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"
+                    class="size-5.5">
                     <path d="M18 6 6 18"></path>
                     <path d="m6 6 12 12"></path>
                 </svg>
-            </div>
+            </button>
         </div>
     </header>
     <main>
+        <!-- Hero: introduce the clinic and summarize its care offering. -->
         <section class="flex items-start lg:items-center justify-between p-7 lg:p-15">
             <div class="flex flex-col mt-7 gap-8">
                 <div class="grid lg:grid-cols-2 w-max gap-2">
@@ -205,7 +216,9 @@
                 </div>
                 <div
                     class="w-80 mr-20 h-80 xl:w-96 xl:h-96 bg-linear-to-br from-red-600/20 to-slate-600/20 rounded-3xl border border-white/10 flex items-center justify-center overflow-hidden">
-                    <img class="w-lg" src="./src/img/hero-image.webp">
+                    <img class="w-lg h-auto" src="./src/img/hero-image.webp"
+                        alt="Two clinicians examining a heart model" width="626" height="418" loading="eager"
+                        fetchpriority="high">
                 </div>
                 <div
                     class="flex items-center gap-3 w-max bg-white rounded-xl px-5 py-3 absolute bottom-[-20px] right-[-40px]">
@@ -222,8 +235,8 @@
                 </div>
             </div>
         </section>
-        <section
-            class="bg-red-600 py-3.5 px-8 gap-2.5 flex flex-col md:flex-row lg:flex-row justify-between items-center">
+        <!-- Emergency callout: direct visitors to urgent cardiac support. -->
+        <div class="bg-red-600 py-3.5 px-8 gap-2.5 flex flex-col md:flex-row lg:flex-row justify-between items-center">
             <div class="flex items-center gap-3.5">
                 <svg class="size-3.5 fill-white animate-pulse" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
                     fill="currentColor">
@@ -236,8 +249,10 @@
                     <span class="text-gray-300 text-sm">Our emergency team is available 24/7 to help you.</span>
                 </div>
             </div>
-            <a href="#" class="rounded-lg px-8 py-3 text-red-500 bg-white text-sm font-bold">Call Emergency Support</a>
-        </section>
+            <a href="tel:+12125550123" aria-label="Call the clinic at +1 (212) 555-0123"
+                class="rounded-lg px-8 py-3 text-red-500 bg-white text-sm font-bold">Call Emergency Support</a>
+        </div>
+        <!-- Appointment section: booking form and appointment details. -->
         <section id="book-appointment" class="flex flex-col gap-7 items-center py-12">
             <div class="section-badge">
                 <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none"
@@ -252,8 +267,8 @@
                 Book Now
             </div>
             <div class="flex flex-col gap-2.5">
-                <h2 class="md:primary-head primary-small-head text-center">Schedule Your Appointment</h2>
-                <p class="md:primary-para primary-small-para mx-auto text-center">Quick, simple online booking. Our team
+                <h2 class="section-title">Schedule Your Appointment</h2>
+                <p class="section-description mx-auto">Quick, simple online booking. Our team
                     will confirm within 2
                     hours during working hours.</p>
             </div>
@@ -285,11 +300,11 @@
                         <label for="preferred-date" class="text-sm text-white">Preferred Date*</label>
                         <input
                             class="bg-slate-700 w-full border border-slate-600 text-white rounded-lg px-4 py-3 text-sm"
-                            type="date" name="preferred-date" id="preferred-date" autocomplete="mobile" required>
+                            type="date" name="preferred-date" id="preferred-date" required>
                     </div>
                     <div class="flex flex-col gap-1.5">
                         <label for="department" class="text-sm text-white">Department*</label>
-                        <select
+                        <select id="department" name="department"
                             class="bg-slate-700 border w-full border-slate-600 text-white rounded-lg px-4 py-3 text-sm">
                             <option>General Cardiology</option>
                             <option>Heart Surgery</option>
@@ -307,8 +322,8 @@
                     </div>
                 </div>
                 <a href="#" class="prim-Button hover:btn-shadow">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.5 -0.5 16 16" fill="none"
-                        id="Calendar-Plus-Line--Streamline-Majesticons" height="25" width="25">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.5 -0.5 16 16" fill="none" height="25"
+                        width="25">
                         <path stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round"
                             d="M2.5 5.625v6.25a1.25 1.25 0 0 0 1.25 1.25h3.75M2.5 5.625V4.375a1.25 1.25 0 0 1 1.25 -1.25h1.25M2.5 5.625h10m0 0V4.375a1.25 1.25 0 0 0 -1.25 -1.25h-1.25m2.5 2.5v1.875m-2.5 -4.375V1.875m0 1.25H5m0 -1.25v1.25m6.875 6.875v1.875m0 1.875v-1.875m0 0h1.875m-1.875 0h-1.875"
                             stroke-width="1"></path>
@@ -317,11 +332,13 @@
                 </a>
             </form>
         </section>
-        <section class="lg:p-18 p-4 bg-slate-800 flex flex-col lg:flex-row gap-10">
+        <!-- Doctor profile: biography, qualifications, and experience metrics. -->
+        <section id="about" class="lg:p-18 p-4 bg-slate-800 flex flex-col lg:flex-row gap-10">
             <div class="relative">
                 <div class="bg-linear-to-br from-red-700 to-black/10 rounded-3xl p-1">
                     <div class="rounded-3xl bg-white px-7 pt-10 pb-11 flex items-center flex-col gap-4">
-                        <img src="./src/img/front-view-doctor-holding-pills-hands.webp" alt="">
+                        <img src="./src/img/front-view-doctor-holding-pills-hands.webp"
+                            alt="Doctor in a white coat holding medication" width="418" height="626" loading="lazy">
                         <div class="text">
                             <h3 class="text-gray-900 text-[22px] font-medium">Dr. Jonathan Carter</h3>
                             <p class="text-red-600 text-sm font-medium text-center">Senior Cardiologist, FACC</p>
@@ -366,19 +383,19 @@
                 </p>
                 <div class="grid grid-cols-2 w-full gap-5 ">
                     <div class="rounded-xl bg-slate-700 py-3 px-4 border border-gray-600 flex flex-col">
-                        <h3 class="text-red-600 text-2xl font-medium">20+</h3>
+                        <div class="text-red-600 text-2xl font-medium">20+</div>
                         <p class="text-gray-400 font-medium">Years Experience</p>
                     </div>
                     <div class="rounded-xl bg-slate-700 py-3 px-4 border border-gray-600 flex flex-col">
-                        <h3 class="text-red-600 text-2xl font-medium">10K+</h3>
+                        <div class="text-red-600 text-2xl font-medium">10K+</div>
                         <p class="text-gray-400 font-medium">Patients Treated</p>
                     </div>
                     <div class="rounded-xl bg-slate-700 py-3 px-4 border border-gray-600 flex flex-col">
-                        <h3 class="text-red-600 text-2xl font-medium">15+</h3>
+                        <div class="text-red-600 text-2xl font-medium">15+</div>
                         <p class="text-gray-400 font-medium">Certifications</p>
                     </div>
                     <div class="rounded-xl bg-slate-700 py-3 px-4 border border-gray-600 flex flex-col">
-                        <h3 class="text-red-600 text-2xl font-medium">50+</h3>
+                        <div class="text-red-600 text-2xl font-medium">50+</div>
                         <p class="text-gray-400 font-medium">Research Papers</p>
                     </div>
                 </div>
@@ -429,8 +446,8 @@
                     </li>
                 </ul>
                 <a href="#" class="prim-Button hover:btn-shadow">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.5 -0.5 16 16" fill="none"
-                        id="Calendar-Plus-Line--Streamline-Majesticons" height="25" width="25">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.5 -0.5 16 16" fill="none" height="25"
+                        width="25">
                         <path stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round"
                             d="M2.5 5.625v6.25a1.25 1.25 0 0 0 1.25 1.25h3.75M2.5 5.625V4.375a1.25 1.25 0 0 1 1.25 -1.25h1.25M2.5 5.625h10m0 0V4.375a1.25 1.25 0 0 0 -1.25 -1.25h-1.25m2.5 2.5v1.875m-2.5 -4.375V1.875m0 1.25H5m0 -1.25v1.25m6.875 6.875v1.875m0 1.875v-1.875m0 0h1.875m-1.875 0h-1.875"
                             stroke-width="1"></path>
@@ -439,7 +456,8 @@
                 </a>
             </div>
         </section>
-        <section class="flex items-center gap-10 flex-col justify-center py-15 px-4 lg:px-8">
+        <!-- Services: overview of the clinic's cardiac care offerings. -->
+        <section id="services" class="flex items-center gap-10 flex-col justify-center py-15 px-4 lg:px-8">
             <div class="flex flex-col gap-4 items-center max-w-sm lg:max-w-xl mx-auto">
                 <div class="section-badge">
                     <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none"
@@ -452,8 +470,8 @@
                     </svg>
                     Our Services
                 </div>
-                <h2 class="md:primary-head primary-small-head text-center">Comprehensive Cardiac Care Services</h2>
-                <p class="md:primary-para primary-small-para text-center">From diagnostics to rehabilitation, we offer a
+                <h2 class="section-title">Comprehensive Cardiac Care Services</h2>
+                <p class="section-description">From diagnostics to rehabilitation, we offer a
                     full spectrum of
                     cardiology
                     services tailored to your heart health needs.
@@ -470,7 +488,8 @@
                         personalized preventive care plans to
                         keep your heart healthy.
                     </p>
-                    <a href="#" class="flex gap-2 text-red-600 font-medium items-center justify-center mt-5">Learn
+                    <a href="#" aria-label="Learn more about cardiac assessment and prevention"
+                        class="flex gap-2 text-red-600 font-medium items-center justify-center mt-5">Learn
                         More
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
@@ -491,7 +510,7 @@
                         testing, and Holter monitoring for
                         accurate heart condition assessment.
                     </p>
-                    <a href="#"
+                    <a href="#" aria-label="Learn more about cardiac diagnostic testing"
                         class="flex gap-2 text-red-600 text-[15px] font-medium items-center justify-center mt-5">Learn
                         More
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
@@ -519,7 +538,7 @@
                         medication management, lifestyle coaching,
                         and continuous monitoring.
                     </p>
-                    <a href="#"
+                    <a href="#" aria-label="Learn more about blood pressure management"
                         class="flex gap-2 text-red-600 text-[15px] font-medium items-center justify-center mt-5">Learn
                         More
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
@@ -545,7 +564,7 @@
                         surgery patients to restore strength
                         and improve quality of life.
                     </p>
-                    <a href="#"
+                    <a href="#" aria-label="Learn more about cardiac rehabilitation"
                         class="flex gap-2 text-red-600 text-[15px] font-medium items-center justify-center mt-5">Learn
                         More
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
@@ -569,7 +588,7 @@
                         modification, nutritional guidance, and
                         targeted preventive therapies.
                     </p>
-                    <a href="#"
+                    <a href="#" aria-label="Learn more about preventive heart care"
                         class="flex gap-2 text-red-600 text-[15px] font-medium items-center justify-center mt-5">Learn
                         More
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
@@ -600,7 +619,7 @@
                         chest pain, arrhythmias, and
                         cardiac emergencies requiring immediate attention.
                     </p>
-                    <a href="#"
+                    <a href="#" aria-label="Learn more about emergency cardiology"
                         class="flex gap-2 text-red-600 text-[15px] font-medium items-center justify-center mt-5">Learn
                         More
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
@@ -613,6 +632,7 @@
                 </div>
             </div>
         </section>
+        <!-- Why CardioCare: explain the clinic's distinguishing strengths. -->
         <section class="bg-slate-800/40 flex flex-col gap-10 py-15 px-2 lg:px-13 items-center">
             <div class="flex flex-col gap-7 items-center max-w-sm lg:max-w-xl mx-auto">
                 <div
@@ -627,8 +647,8 @@
                     WHY CHOOSE US
                 </div>
                 <div class="flex flex-col max-md:gap-2 items-center">
-                    <h2 class="md:primary-head primary-small-head text-center">The CardioCare Difference</h2>
-                    <p class="md:primary-para primary-small-para text-center">Excellence in cardiac care with a
+                    <h2 class="section-title">The CardioCare Difference</h2>
+                    <p class="section-description">Excellence in cardiac care with a
                         patient-first approach backed
                         by
                         cutting-edge technology.
@@ -708,25 +728,27 @@
                 </div>
             </div>
         </section>
+        <!-- Impact statistics: key figures about the clinic and its care. -->
         <section class="flex items-center justify-evenly flex-wrap gap-5 py-15 bg-red-600">
             <div class="figure-flex">
-                <h2 class="figure-small-head fig-count" data-count="20">20</h2>
+                <div class="figure-small-head lg:text-5xl fig-count" data-count="20">20</div>
                 <p class="figure-para">Years of Experience</p>
             </div>
             <div class="figure-flex">
-                <h2 class="figure-small-head fig-count" data-count="10000">10,000+</h2>
+                <div class="figure-small-head lg:text-5xl fig-count" data-count="10000">10,000+</div>
                 <p class="figure-para">Patients Treated</p>
             </div>
             <div class="figure-flex">
-                <h2 class="figure-small-head fig-count" data-count="98">98</h2>
+                <div class="figure-small-head lg:text-5xl fig-count" data-count="98">98</div>
                 <p class="figure-para">% Patient Satisfaction</p>
             </div>
             <div class="figure-flex">
-                <h2 class="figure-small-head">24/7</h2>
+                <div class="figure-small-head lg:text-5xl">24/7</div>
                 <p class="figure-para">Emergency Care</p>
             </div>
         </section>
-        <section class="bg-slate-950 flex flex-col gap-10 py-15 px-4 lg:px-13 items-center">
+        <!-- Treatment process: outline the patient's care journey. -->
+        <section class="content-section bg-slate-950">
             <div class="flex flex-col gap-7 items-center lg:max-w-xl mx-auto">
                 <div class="section-badge text-sm uppercase">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
@@ -739,8 +761,8 @@
                     Treatment Process
                 </div>
                 <div class="flex flex-col gap-2 items-center">
-                    <h2 class="md:primary-head primary-small-head text-center">Your Journey to Better Heart Health</h2>
-                    <p class="md:primary-para primary-small-para text-center">A clear, structured approach to cardiac
+                    <h2 class="section-title">Your Journey to Better Heart Health</h2>
+                    <p class="section-description">A clear, structured approach to cardiac
                         care from
                         first visit to
                         ongoing wellness.
@@ -844,7 +866,9 @@
                 </div>
             </div>
         </section>
-        <section class="bg-slate-800 flex flex-col gap-10 py-15 px-4 lg:px-14 items-center w-full mx-auto">
+        <!-- Departments: specialty teams and services available at the clinic. -->
+        <section id="departments"
+            class="bg-slate-800 flex flex-col gap-10 py-15 px-4 lg:px-14 items-center w-full mx-auto">
             <div class="flex flex-col gap-7 items-center justify-center">
                 <div class="section-badge text-sm uppercase">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
@@ -858,8 +882,8 @@
                     Departments
                 </div>
                 <div class="flex gap-2 flex-col items-center">
-                    <h2 class="md:primary-head primary-small-head text-center">Specialized Medical Departments</h2>
-                    <p class="md:primary-para primary-small-para text-center">Each department staffed with
+                    <h2 class="section-title">Specialized Medical Departments</h2>
+                    <p class="section-description">Each department staffed with
                         sub-specialists and equipped with
                         the latest cardiac care technology.
                     </p>
@@ -971,6 +995,7 @@
                 </div>
             </div>
         </section>
+        <!-- Testimonials: patient stories displayed in a responsive slider. -->
         <section class="bg-slate-950 flex flex-col gap-10 py-15 px-10 items-center w-full">
             <div class="flex flex-col gap-7 items-center">
                 <div class="section-badge text-sm uppercase">
@@ -984,14 +1009,15 @@
                     Testimonials
                 </div>
                 <div class="flex flex-col gap-2 items-center">
-                    <h2 class="md:primary-head primary-small-head text-center">What Our Patients Say</h2>
-                    <p class="md:primary-para primary-small-para text-center">Thousands of patients trust CardioCare
+                    <h2 class="section-title">What Our Patients Say</h2>
+                    <p class="section-description">Thousands of patients trust CardioCare
                         with their heart health.
                         Here are their stories.
                     </p>
                 </div>
             </div>
-            <div class="w-full py-8 max-w-[1168px] mx-auto">
+            <div id="testimonial-slider" role="region" aria-label="Patient testimonials"
+                class="w-full py-8 max-w-[1168px] mx-auto">
                 <div class="overflow-hidden">
                     <div id="testi-track" class="flex gap-7">
                         <div
@@ -1104,32 +1130,41 @@
                     </div>
                 </div>
                 <div class="flex gap-5 w-full items-center justify-center my-7.5">
-                    <div id="left-btn" class="border-2 border-red-600 p-2 rounded-full text-red-600 cursor-pointer">
+                    <button type="button" id="left-btn" aria-label="Previous testimonials"
+                        class="border-2 border-red-600 p-2 rounded-full text-red-600 cursor-pointer">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-left"
                             aria-hidden="true" class="w-5 h-5">
                             <path d="m15 18-6-6 6-6"></path>
                         </svg>
-                    </div>
+                    </button>
                     <div class="flex gap-2">
-                        <button class="snap-btn testi-slide-btn"></button>
-                        <button class="snap-btn testi-slide-btn"></button>
-                        <button class="snap-btn testi-slide-btn"></button>
-                        <button class="snap-btn testi-slide-btn"></button>
-                        <button class="snap-btn testi-slide-btn"></button>
-                        <button class="snap-btn testi-slide-btn"></button>
+                        <button type="button" class="snap-btn testi-slide-btn" aria-label="Go to testimonial 1"
+                            aria-pressed="false"></button>
+                        <button type="button" class="snap-btn testi-slide-btn" aria-label="Go to testimonial 2"
+                            aria-pressed="false"></button>
+                        <button type="button" class="snap-btn testi-slide-btn" aria-label="Go to testimonial 3"
+                            aria-pressed="false"></button>
+                        <button type="button" class="snap-btn testi-slide-btn" aria-label="Go to testimonial 4"
+                            aria-pressed="false"></button>
+                        <button type="button" class="snap-btn testi-slide-btn" aria-label="Go to testimonial 5"
+                            aria-pressed="false"></button>
+                        <button type="button" class="snap-btn testi-slide-btn" aria-label="Go to testimonial 6"
+                            aria-pressed="false"></button>
                     </div>
-                    <div id="right-btn" class="border-2 border-red-600 p-2 rounded-full text-red-600 cursor-pointer">
+                    <button type="button" id="right-btn" aria-label="Next testimonials"
+                        class="border-2 border-red-600 p-2 rounded-full text-red-600 cursor-pointer">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-right"
                             aria-hidden="true" class="w-5 h-5">
                             <path d="m9 18 6-6-6-6"></path>
                         </svg>
-                    </div>
+                    </button>
                 </div>
             </div>
         </section>
-        <section class="bg-slate-800 flex flex-col gap-10 py-15 px-4 lg:px-13 items-center">
+        <!-- Heart-health articles: recent guidance and clinic updates. -->
+        <section id="health-blog" class="bg-slate-800 flex flex-col gap-10 py-15 px-4 lg:px-13 items-center">
             <div class="flex flex-col gap-7 items-center">
                 <div class="section-badge text-sm uppercase">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
@@ -1142,8 +1177,8 @@
                     Health Blog
                 </div>
                 <div class="flex flex-col gap-2">
-                    <h2 class="md:primary-head primary-small-head text-center">Heart Health Insights</h2>
-                    <p class="md:primary-para primary-small-para text-center">Expert articles on cardiology, preventive
+                    <h2 class="section-title">Heart Health Insights</h2>
+                    <p class="section-description">Expert articles on cardiology, preventive
                         care, healthy living,
                         and the latest in heart health research.
                     </p>
@@ -1291,7 +1326,8 @@
                 <span class="text-small-text font-bold">View All Articles</span>
             </a>
         </section>
-        <section class="bg-slate-950 flex flex-col gap-10 py-15 px-4 lg:px-13 items-center">
+        <!-- FAQs: answers to common questions about care and appointments. -->
+        <section class="content-section bg-slate-950">
             <div class="flex flex-col gap-7 items-center">
                 <div class="section-badge text-sm uppercase">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -1304,8 +1340,8 @@
                     FAQ
                 </div>
                 <div class="flex flex-col gap-2">
-                    <h2 class="md:primary-head primary-small-head text-center">Frequently Asked Questions</h2>
-                    <p class="md:primary-para primary-small-para text-center">Everything you need to know about our
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-description">Everything you need to know about our
                         services and booking
                         process.
                     </p>
@@ -1313,9 +1349,9 @@
             </div>
             <div class="max-w-6xl w-full flex flex-col gap-8">
                 <div class="text-white faq-item border-b w-full pb-5.5">
-                    <div
-                        class="faq-switch flex justify-between w-full gap-5 items-center hover:text-red-500 cursor-pointer">
-                        <h4 class="font-bold">How do I book an appointment?</h4>
+                    <button type="button" aria-expanded="false" aria-controls="faq-answer-1"
+                        class="faq-switch flex justify-between w-full gap-5 items-center hover:text-red-500 cursor-pointer bg-transparent border-0 p-0 text-left">
+                        <h3 class="font-bold">How do I book an appointment?</h3>
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
                             data-lucide="plus" aria-hidden="true"
@@ -1323,8 +1359,9 @@
                             <path d="M5 12h14"></path>
                             <path d="M12 5v14"></path>
                         </svg>
-                    </div>
-                    <div class="text-display grid grid-rows-[0fr] transition-all duration-300 ease-in-out">
+                    </button>
+                    <div id="faq-answer-1"
+                        class="text-display grid grid-rows-[0fr] transition-all duration-300 ease-in-out">
                         <div class="overflow-hidden">
                             <p class=" pt-5.5 text-gray-500">You can book online using
                                 the
@@ -1338,9 +1375,9 @@
                     </div>
                 </div>
                 <div class="text-white faq-item border-b w-full pb-5.5">
-                    <div
-                        class="faq-switch flex justify-between w-full gap-5 items-center hover:text-red-500 cursor-pointer">
-                        <h4 class="font-bold">What heart conditions do you treat?</h4>
+                    <button type="button" aria-expanded="false" aria-controls="faq-answer-2"
+                        class="faq-switch flex justify-between w-full gap-5 items-center hover:text-red-500 cursor-pointer bg-transparent border-0 p-0 text-left">
+                        <h3 class="font-bold">What heart conditions do you treat?</h3>
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
                             data-lucide="plus" aria-hidden="true"
@@ -1348,8 +1385,9 @@
                             <path d="M5 12h14"></path>
                             <path d="M12 5v14"></path>
                         </svg>
-                    </div>
-                    <div class="text-display grid grid-rows-[0fr] transition-all duration-300 ease-in-out">
+                    </button>
+                    <div id="faq-answer-2"
+                        class="text-display grid grid-rows-[0fr] transition-all duration-300 ease-in-out">
                         <div class="overflow-hidden">
                             <p class=" pt-5.5 text-gray-500">We treat a comprehensive range of
                                 cardiovascular conditions including coronary artery disease, heart failure, arrhythmias,
@@ -1360,9 +1398,9 @@
                     </div>
                 </div>
                 <div class="text-white faq-item border-b w-full pb-5.5">
-                    <div
-                        class="faq-switch flex justify-between w-full gap-5 items-center hover:text-red-500 cursor-pointer">
-                        <h4 class="font-bold">Do you offer emergency consultations?</h4>
+                    <button type="button" aria-expanded="false" aria-controls="faq-answer-3"
+                        class="faq-switch flex justify-between w-full gap-5 items-center hover:text-red-500 cursor-pointer bg-transparent border-0 p-0 text-left">
+                        <h3 class="font-bold">Do you offer emergency consultations?</h3>
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
                             data-lucide="plus" aria-hidden="true"
@@ -1370,8 +1408,9 @@
                             <path d="M5 12h14"></path>
                             <path d="M12 5v14"></path>
                         </svg>
-                    </div>
-                    <div class="text-display grid grid-rows-[0fr] transition-all duration-300 ease-in-out">
+                    </button>
+                    <div id="faq-answer-3"
+                        class="text-display grid grid-rows-[0fr] transition-all duration-300 ease-in-out">
                         <div class="overflow-hidden">
                             <p class=" pt-5.5 text-gray-500">Yes, our emergency cardiac care line
                                 is available 24 hours a day, 7 days a week. If you're experiencing chest pain, shortness
@@ -1382,9 +1421,9 @@
                     </div>
                 </div>
                 <div class="text-white faq-item border-b w-full pb-5.5">
-                    <div
-                        class="faq-switch flex justify-between w-full gap-5 items-center hover:text-red-500 cursor-pointer">
-                        <h4 class="font-bold">What insurance plans are accepted?</h4>
+                    <button type="button" aria-expanded="false" aria-controls="faq-answer-4"
+                        class="faq-switch flex justify-between w-full gap-5 items-center hover:text-red-500 cursor-pointer bg-transparent border-0 p-0 text-left">
+                        <h3 class="font-bold">What insurance plans are accepted?</h3>
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
                             data-lucide="plus" aria-hidden="true"
@@ -1392,8 +1431,9 @@
                             <path d="M5 12h14"></path>
                             <path d="M12 5v14"></path>
                         </svg>
-                    </div>
-                    <div class="text-display grid grid-rows-[0fr] transition-all duration-300 ease-in-out">
+                    </button>
+                    <div id="faq-answer-4"
+                        class="text-display grid grid-rows-[0fr] transition-all duration-300 ease-in-out">
                         <div class="overflow-hidden">
                             <p class=" pt-5.5 text-gray-500">We accept most major insurance plans
                                 including Medicare, Medicaid, Blue Cross Blue Shield, Aetna, Cigna, UnitedHealth, and
@@ -1404,9 +1444,9 @@
                     </div>
                 </div>
                 <div class="text-white faq-item border-b w-full pb-5.5">
-                    <div
-                        class="faq-switch flex justify-between w-full gap-5 items-center hover:text-red-500 cursor-pointer">
-                        <h4 class="font-bold">How long does a first consultation take?</h4>
+                    <button type="button" aria-expanded="false" aria-controls="faq-answer-5"
+                        class="faq-switch flex justify-between w-full gap-5 items-center hover:text-red-500 cursor-pointer bg-transparent border-0 p-0 text-left">
+                        <h3 class="font-bold">How long does a first consultation take?</h3>
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
                             data-lucide="plus" aria-hidden="true"
@@ -1414,8 +1454,9 @@
                             <path d="M5 12h14"></path>
                             <path d="M12 5v14"></path>
                         </svg>
-                    </div>
-                    <div class="text-display grid grid-rows-[0fr] transition-all duration-300 ease-in-out">
+                    </button>
+                    <div id="faq-answer-5"
+                        class="text-display grid grid-rows-[0fr] transition-all duration-300 ease-in-out">
                         <div class="overflow-hidden">
                             <p class=" pt-5.5 text-gray-500">An initial consultation typically
                                 takes 45-60 minutes. This includes a detailed medical history review, physical
@@ -1426,9 +1467,9 @@
                     </div>
                 </div>
                 <div class="text-white faq-item border-b w-full pb-5.5">
-                    <div
-                        class="faq-switch flex justify-between w-full gap-5 items-center hover:text-red-500 cursor-pointer">
-                        <h4 class="font-bold">Do you offer telemedicine consultations?</h4>
+                    <button type="button" aria-expanded="false" aria-controls="faq-answer-6"
+                        class="faq-switch flex justify-between w-full gap-5 items-center hover:text-red-500 cursor-pointer bg-transparent border-0 p-0 text-left">
+                        <h3 class="font-bold">Do you offer telemedicine consultations?</h3>
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
                             data-lucide="plus" aria-hidden="true"
@@ -1436,8 +1477,9 @@
                             <path d="M5 12h14"></path>
                             <path d="M12 5v14"></path>
                         </svg>
-                    </div>
-                    <div class="text-display grid grid-rows-[0fr] transition-all duration-300 ease-in-out">
+                    </button>
+                    <div id="faq-answer-6"
+                        class="text-display grid grid-rows-[0fr] transition-all duration-300 ease-in-out">
                         <div class="overflow-hidden">
                             <p class=" pt-5.5 text-gray-500">Yes, we offer secure video
                                 consultations for follow-up visits, medication reviews, and initial assessments (where
@@ -1449,6 +1491,7 @@
                 </div>
             </div>
         </section>
+        <!-- Appointment call to action: encourage visitors to contact the clinic. -->
         <section
             class="w-full py-16 bg-linear-to-br from-slate-900 from-50% via-slate-950 via-60% to-red-900 flex flex-col gap-10 px-4 lg:px-13 items-center">
             <div class="flex flex-col gap-7 items-center">
@@ -1497,6 +1540,7 @@
                 </a>
             </div>
         </section>
+        <!-- Newsletter signup: collect email subscriptions for health updates. -->
         <section class="w-full py-16 to-red-900 flex flex-col gap-10 px-4 lg:px-13 items-center">
             <div class="flex flex-col gap-7 items-center">
                 <div class="flex bg-red-600 items-center justify-center p-3 rounded-full">
@@ -1508,8 +1552,8 @@
                     </svg>
                 </div>
                 <div class="flex flex-col gap-2 items-center">
-                    <h2 class="md:primary-head primary-small-head text-center">Subscribe to Heart Health Updates</h2>
-                    <p class="md:primary-para primary-small-para text-center">Receive expert health tips, wellness
+                    <h2 class="section-title">Subscribe to Heart Health Updates</h2>
+                    <p class="section-description">Receive expert health tips, wellness
                         updates, cardiology news,
                         and clinic announcements directly to your inbox.
                     </p>
@@ -1521,7 +1565,8 @@
                         focus:outline-hidden
                         focus:ring-1 
                         focus:ring-red-500
-                        focus:shadow-[0_0_15px_rgba(239,68,68,0.35)]" type="email" name="email" id="email"
+                        focus:shadow-[0_0_15px_rgba(239,68,68,0.35)]" type="email" name="email" id="updates-email"
+                            aria-label="Email address for heart health updates" autocomplete="email"
                             placeholder="Enter your email address">
                         <button type="submit"
                             class="flex gap-2 items-center hover:btn-shadow hover:-translate-y-0.5 transition-transform cursor-pointer justify-center bg-red-700 text-white rounded-lg py-3 px-3.5">
@@ -1541,7 +1586,8 @@
                 </div>
             </div>
         </section>
-        <section class="bg-slate-950 flex flex-col gap-10 py-15 px-4 lg:px-13 items-center">
+        <!-- Contact details: phone, location, and hours for the clinic. -->
+        <section id="contact" class="content-section bg-slate-950">
             <div class="flex flex-col gap-7 items-center">
                 <div class="section-badge text-sm uppercase">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -1555,8 +1601,8 @@
                     Contact Us
                 </div>
                 <div class="flex flex-col gap-2 items-center">
-                    <h2 class="md:primary-head primary-small-head text-center">Get In Touch</h2>
-                    <p class="md:primary-para primary-small-para text-center">We're here to answer your questions and
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-description">We're here to answer your questions and
                         help you on your heart
                         health journey.
                     </p>
@@ -1576,7 +1622,8 @@
                             </path>
                         </svg>
                     </div>
-                    <h3 class="text-red-600 text-lg font-bold">+1 (800) CARDIO</h3>
+                    <a href="tel:+12125550123" aria-label="Call the clinic at +1 (212) 555-0123"
+                        class="text-red-600 text-lg font-bold">+1 (800) CARDIO</a>
                     <p class="text-gray-500 font-medium">Available 24 hours, 7 days a week</p>
                 </div>
                 <div class="w-full rounded-2xl bg-white p-8 flex flex-col justify-center items-center">
@@ -1611,6 +1658,7 @@
                 </div>
             </div>
         </section>
+        <!-- Emergency contact strip and decorative ECG divider. -->
         <section>
             <div
                 class="flex flex-col lg:flex-row justify-between gap-5 py-6 px-4 lg:px-15 bg-linear-to-r from-red-900 via-red-500 to-red-900">
@@ -1632,7 +1680,7 @@
                     </div>
                 </div>
                 <div class="flex gap-3 items-center justify-center">
-                    <a href="tel:+1 (800)"
+                    <a href="tel:+12125550123" aria-label="Call the clinic at +1 (212) 555-0123"
                         class="flex gap-2 items-center justify-center bg-white text-red-500 py-2.5 px-4.5 rounded-lg text-sm font-medium">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="phone"
@@ -1665,7 +1713,9 @@
         </section>
     </main>
 
+    <!-- Footer: clinic overview, newsletter, resources, hours, and trust signals. -->
     <footer class="px-4 lg:px-13 pt-13 pb-3 bg-slate-950">
+        <!-- Clinic summary, social links, and footer newsletter form. -->
         <section class="py-7 flex flex-col gap-5 lg:flex-row justify-between items-start border-b border-slate-700">
             <div class="flex flex-col gap-5">
                 <div class="flex gap-3 items-center">
@@ -1747,31 +1797,35 @@
                     <p class="text-slate-700 text-xs">Follow Us:</p>
                     <ul class="flex gap-2 items-center">
                         <li>
-                            <a href="#" class="bg-blue-500 rounded-full p-2.5 flex items-center">
-                                <svg class="size-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <a href="#" aria-label="Facebook" class="bg-blue-500 rounded-full p-2.5 flex items-center">
+                                <svg class="size-4 text-white" fill="currentColor" viewBox="0 0 24 24"
+                                    aria-hidden="true">
                                     <path
                                         d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z">
                                     </path>
                                 </svg>
                             </a>
                         </li>
-                        <li><a href=""
+                        <li><a href="" aria-label="Instagram"
                                 class="bg-linear-to-tr from-yellow-500 from-20% to-pink-500 to-50% rounded-full p-2.5 flex items-center">
-                                <svg class="size-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <svg class="size-4 text-white" fill="currentColor" viewBox="0 0 24 24"
+                                    aria-hidden="true">
                                     <path
                                         d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z">
                                     </path>
                                 </svg>
                             </a></li>
-                        <li><a href="" class="bg-blue-600 rounded-full p-2.5 flex items-center">
-                                <svg class="size-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <li><a href="" aria-label="LinkedIn" class="bg-blue-600 rounded-full p-2.5 flex items-center">
+                                <svg class="size-4 text-white" fill="currentColor" viewBox="0 0 24 24"
+                                    aria-hidden="true">
                                     <path
                                         d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z">
                                     </path>
                                 </svg>
                             </a></li>
-                        <li><a href="" class="bg-red-600 rounded-full p-2.5 flex items-center">
-                                <svg class="size-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <li><a href="" aria-label="YouTube" class="bg-red-600 rounded-full p-2.5 flex items-center">
+                                <svg class="size-4 text-white" fill="currentColor" viewBox="0 0 24 24"
+                                    aria-hidden="true">
                                     <path
                                         d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z">
                                     </path>
@@ -1809,8 +1863,9 @@
                         focus:outline-hidden
                         focus:ring-1 
                         focus:ring-red-500+
-                        focus:shadow-[0_0_15px_rgba(239,68,68,0.35)]" type="email" name="email" id="email"
-                            placeholder="Enter your email address">
+                        focus:shadow-[0_0_15px_rgba(239,68,68,0.35)]" type="email" name="email"
+                            id="footer-newsletter-email" aria-label="Email address for the CardioCare newsletter"
+                            autocomplete="email" placeholder="Enter your email address">
                         <button type="submit"
                             class="flex gap-2 hover:btn-shadow hover:-translate-y-0.5 transition-transform cursor-pointer items-center justify-center bg-red-700 text-white rounded-lg py-2.5 px-3.5">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
@@ -1836,6 +1891,7 @@
                 </div>
             </div>
         </section>
+        <!-- Footer navigation, weekly schedule, and clinic contact information. -->
         <section class="py-7 border-b border-slate-700">
             <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 justify-center lg:max-w-7xl">
                 <!-- COLUMN 1: Medical Services -->
@@ -2207,7 +2263,9 @@
                             </div>
                             <div class="text">
                                 <div class="text-white">Phone</div>
-                                <div class="text-slate-500">+1 (800) CARDIO <br> +1 (212) 555-0123</div>
+                                <div class="text-slate-500">+1 (800) CARDIO <br>
+                                    <a href="tel:+12125550123">+1 (212) 555-0123</a>
+                                </div>
                             </div>
                         </li>
                         <li class="flex gap-2 items-center text-sm">
@@ -2222,7 +2280,9 @@
                             </div>
                             <div class="text">
                                 <div class="text-white">Email</div>
-                                <div class="text-slate-500">care@cardiocare.com <br> appointments@cardiocare.com
+                                <div class="text-slate-500"><a href="mailto:care@cardiocare.com">care@cardiocare.com</a>
+                                    <br>
+                                    <a href="mailto:appointments@cardiocare.com">appointments@cardiocare.com</a>
                                 </div>
                             </div>
                         </li>
@@ -2230,6 +2290,7 @@
                 </div>
             </div>
         </section>
+        <!-- Clinic gallery. -->
         <section class="py-7 border-b border-slate-700">
             <div class="flex justify-between">
                 <h3
@@ -2247,8 +2308,9 @@
             </div>
             <div class="grid grid-cols-3 lg:grid-cols-6 gap-2 w-full">
                 <a href="#" class="relative overflow-hidden rounded-xl group inline-block">
-                    <img src="./src/img/team-members/memb-1.webp" alt="person-typing"
-                        class="rounded-xl transition-transform duration-400 group-hover:scale-108">
+                    <img src="./src/img/team-members/memb-1.webp" alt="Hands working at a laptop beside a stethoscope"
+                        width="200" height="200" loading="lazy"
+                        class="size-50 rounded-xl transition-transform duration-400 group-hover:scale-108">
                     <div class="absolute inset-0 flex items-center justify-center group-hover:bg-red-500/25">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zoom-in"
@@ -2262,8 +2324,9 @@
                     </div>
                 </a>
                 <a href="#" class="relative overflow-hidden rounded-xl group inline-block">
-                    <img src="./src/img/team-members/memb-2.webp" alt="person-typing"
-                        class="rounded-xl transition-transform duration-400 group-hover:scale-108">
+                    <img src="./src/img/team-members/memb-2.webp" alt="Doctor speaking with a patient" width="200"
+                        height="200" loading="lazy"
+                        class="size-50 rounded-xl transition-transform duration-400 group-hover:scale-108">
                     <div class="absolute inset-0 flex items-center justify-center group-hover:bg-red-500/25">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zoom-in"
@@ -2277,8 +2340,9 @@
                     </div>
                 </a>
                 <a href="#" class="relative overflow-hidden rounded-xl group inline-block">
-                    <img src="./src/img/team-members/memb-3.webp" alt="person-typing"
-                        class="rounded-xl transition-transform duration-400 group-hover:scale-108">
+                    <img src="./src/img/team-members/memb-3.webp" alt="Surgical team preparing for a procedure"
+                        width="200" height="200" loading="lazy"
+                        class="size-50 rounded-xl transition-transform duration-400 group-hover:scale-108">
                     <div class="absolute inset-0 flex items-center justify-center group-hover:bg-red-500/25">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zoom-in"
@@ -2292,8 +2356,9 @@
                     </div>
                 </a>
                 <a href="#" class="relative overflow-hidden rounded-xl group inline-block">
-                    <img src="./src/img/team-members/memb-4.webp" alt="person-typing"
-                        class="rounded-xl transition-transform duration-400 group-hover:scale-108">
+                    <img src="./src/img/team-members/memb-4.webp" alt="Anatomical brain model in a clinic" width="200"
+                        height="200" loading="lazy"
+                        class="size-50 rounded-xl transition-transform duration-400 group-hover:scale-108">
                     <div class="absolute inset-0 flex items-center justify-center group-hover:bg-red-500/25">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zoom-in"
@@ -2307,8 +2372,9 @@
                     </div>
                 </a>
                 <a href="#" class="relative overflow-hidden rounded-xl group inline-block">
-                    <img src="./src/img/team-members/memb-5.webp" alt="person-typing"
-                        class="rounded-xl transition-transform duration-400 group-hover:scale-108">
+                    <img src="./src/img/team-members/memb-5.webp" alt="Cardiologist in a white coat" width="200"
+                        height="200" loading="lazy"
+                        class="size-50 rounded-xl transition-transform duration-400 group-hover:scale-108">
                     <div class="absolute inset-0 flex items-center justify-center group-hover:bg-red-500/25">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zoom-in"
@@ -2322,8 +2388,9 @@
                     </div>
                 </a>
                 <a href="#" class="relative overflow-hidden rounded-xl group inline-block">
-                    <img src="./src/img/team-members/memb-6.webp" alt="person-typing"
-                        class="rounded-xl transition-transform duration-400 group-hover:scale-108">
+                    <img src="./src/img/team-members/memb-6.webp" alt="Surgical team caring for a patient" width="200"
+                        height="200" loading="lazy"
+                        class="size-50 rounded-xl transition-transform duration-400 group-hover:scale-108">
                     <div class="absolute inset-0 flex items-center justify-center group-hover:bg-red-500/25">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zoom-in"
@@ -2338,6 +2405,7 @@
                 </a>
             </div>
         </section>
+        <!-- Accreditations and recently published articles. -->
         <section class="grid md:grid-cols-2 gap-10 w-full py-7 border-b border-slate-700">
             <div class="flex flex-col gap-2 items-start">
                 <h2
@@ -2421,7 +2489,8 @@
                 <div class="flex flex-col gap-4 w-full">
                     <a href="#"
                         class="flex gap-2 rounded-xl group hover:bg-gray-800 bg-gray-900 outline outline-slate-700 p-3">
-                        <img src="./src/img/article-images/article-1" alt="heart-img" class="rounded-xl h-14 w-14">
+                        <img src="./src/img/article-images/article-1" alt="" width="80" height="80" loading="lazy"
+                            class="rounded-xl size-14">
                         <div class="text-sm">
                             <h3 class="text-white group-hover:text-red-400">10 Early Warning Signs of Heart Disease You
                                 Shouldn't Ignore</h3>
@@ -2440,7 +2509,8 @@
                     </a>
                     <a href="#"
                         class="flex gap-2 rounded-xl group hover:bg-gray-800 bg-gray-900 outline outline-slate-700 p-3">
-                        <img src="./src/img/article-images/article-2" alt="heart-img" class="rounded-xl h-14 w-14">
+                        <img src="./src/img/article-images/article-2" alt="" width="80" height="80" loading="lazy"
+                            class="rounded-xl size-14">
                         <div class="text-sm">
                             <h3 class="text-white group-hover:text-red-400">How to Lower Your Blood Pressure Naturally
                             </h3>
@@ -2459,7 +2529,8 @@
                     </a>
                     <a href="#"
                         class="flex gap-2 rounded-xl group hover:bg-gray-800 bg-gray-900 outline outline-slate-700 p-3">
-                        <img src="./src/img/article-images/article-3" alt="heart-img" class="rounded-xl h-14 w-14">
+                        <img src="./src/img/article-images/article-3" alt="" width="80" height="80" loading="lazy"
+                            class="rounded-xl size-14">
                         <div class="text-sm">
                             <h3 class="text-white group-hover:text-red-400">The Mediterranean Diet & Heart Health: What
                                 the Science Says</h3>
@@ -2479,7 +2550,8 @@
                 </div>
             </div>
         </section>
-        <section class="py-7 grid md:grid-cols-2 lg:grid-cols-3 justify-between gap-5 items-center">
+        <!-- Copyright, legal links, and accepted insurance providers. -->
+        <div class="py-7 grid md:grid-cols-2 lg:grid-cols-3 justify-between gap-5 items-center">
             <div class="text-slate-400 text-center">
                 <p class="text-sm">&copy; 2026 <span class="text-white/80 font-medium">CardioCare</span>. All
                     rights reserved by <a href="#" class="text-white/80 font-medium">K29Solutions</a>. Designed for <br>
@@ -2505,9 +2577,10 @@
                 <span class="rounded-sm outline outline-slate-700 bg-slate-800 py-0.5 px-2">BCBS</span>
                 <span class="rounded-sm outline outline-slate-700 bg-slate-800 py-0.5 px-2">+more</span>
             </div>
-        </section>
+        </div>
     </footer>
-    <a id="scroll-btn" href="#"
+    <!-- Back-to-top control shown after scrolling down the page. -->
+    <a id="scroll-btn" href="#top" aria-label="Back to top"
         class="p-3.5 hidden rounded-full cursor-pointer bg-red-800 shadow-[0_0_20px_rgba(239,68,68,0.40)] items-center justify-center fixed z-2 bottom-7 right-7">
         <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"
             stroke-linejoin="round" class="size-5">
@@ -2516,11 +2589,12 @@
                 fill="white" stroke="none"></path>
         </svg>
     </a>
+    <!-- Sticky appointment action shown on small screens. -->
     <div class="bg-white w-full p-3 hidden max-sm:fixed max-sm:flex max-sm:bottom-0">
         <a href="#book-appointment" class="prim-Button hover:btn-shadow w-full justify-center">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                data-lucide="calendar-plus" aria-hidden="true" class="lucide lucide-calendar-plus w-5 h-5">
+                data-lucide="calendar-plus" aria-hidden="true" class="w-5 h-5">
                 <path d="M16 18h6"></path>
                 <path d="M16 2v3"></path>
                 <path d="M19 15v6"></path>
@@ -2531,7 +2605,8 @@
             <span class="text-small-text font-bold">Book Appointment Now</span>
         </a>
     </div>
-    <script src="./src/script.js"></script>
+    <!-- Page interactions: navigation, counters, slider, FAQs, and back-to-top. -->
+    <script src="./src/script.js" defer></script>
 </body>
 
 </html>

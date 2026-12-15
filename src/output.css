@@ -80,10 +80,11 @@
     --text-4xl--line-height: calc(2.5 / 2.25);
     --text-5xl: 3rem;
     --text-5xl--line-height: 1;
+    --text-6xl: 3.75rem;
+    --text-6xl--line-height: 1;
     --font-weight-medium: 500;
     --font-weight-semibold: 600;
     --font-weight-bold: 700;
-    --tracking-wide: 0.025em;
     --tracking-wider: 0.05em;
     --radius-sm: 0.25rem;
     --radius-lg: 0.5rem;
@@ -354,6 +355,17 @@
   .mb-13 {
     margin-bottom: calc(var(--spacing) * 13);
   }
+  .content-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: calc(var(--spacing) * 10);
+    padding-inline: calc(var(--spacing) * 4);
+    padding-block: calc(var(--spacing) * 15);
+    @media (width >= 64rem) {
+      padding-inline: calc(var(--spacing) * 13);
+    }
+  }
   .figure-flex {
     display: flex;
     flex-direction: column;
@@ -471,13 +483,17 @@
     width: calc(var(--spacing) * 10);
     height: calc(var(--spacing) * 10);
   }
-  .size-13 {
-    width: calc(var(--spacing) * 13);
-    height: calc(var(--spacing) * 13);
+  .size-14 {
+    width: calc(var(--spacing) * 14);
+    height: calc(var(--spacing) * 14);
   }
   .size-20 {
     width: calc(var(--spacing) * 20);
     height: calc(var(--spacing) * 20);
+  }
+  .size-50 {
+    width: calc(var(--spacing) * 50);
+    height: calc(var(--spacing) * 50);
   }
   .size-\[14px\] {
     width: 14px;
@@ -516,11 +532,21 @@
   .h-10 {
     height: calc(var(--spacing) * 10);
   }
-  .h-14 {
-    height: calc(var(--spacing) * 14);
-  }
   .h-80 {
     height: calc(var(--spacing) * 80);
+  }
+  .h-auto {
+    height: auto;
+  }
+  .section-description {
+    width: calc(var(--spacing) * 80);
+    text-align: center;
+    --tw-font-weight: var(--font-weight-medium);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-gray-400);
+    @media (width >= 48rem) {
+      width: calc(var(--spacing) * 140);
+    }
   }
   .primary-small-para {
     --tw-font-weight: var(--font-weight-medium);
@@ -563,9 +589,6 @@
   .w-10 {
     width: calc(var(--spacing) * 10);
   }
-  .w-14 {
-    width: calc(var(--spacing) * 14);
-  }
   .w-80 {
     width: calc(var(--spacing) * 80);
   }
@@ -589,9 +612,6 @@
   }
   .max-w-88 {
     max-width: calc(var(--spacing) * 88);
-  }
-  .max-w-\[300px\] {
-    max-width: 300px;
   }
   .max-w-\[345px\] {
     max-width: 345px;
@@ -757,6 +777,10 @@
     border-style: var(--tw-border-style);
     border-width: 1px;
   }
+  .border-0 {
+    border-style: var(--tw-border-style);
+    border-width: 0px;
+  }
   .border-2 {
     border-style: var(--tw-border-style);
     border-width: 2px;
@@ -921,6 +945,9 @@
   }
   .bg-slate-950 {
     background-color: var(--color-slate-950);
+  }
+  .bg-transparent {
+    background-color: transparent;
   }
   .bg-white {
     background-color: var(--color-white);
@@ -1096,6 +1123,9 @@
   .stroke-blue-600 {
     stroke: var(--color-blue-600);
   }
+  .p-0 {
+    padding: 0px;
+  }
   .p-1 {
     padding: var(--spacing);
   }
@@ -1222,8 +1252,23 @@
   .pl-7 {
     padding-left: calc(var(--spacing) * 7);
   }
+  .section-title {
+    text-align: center;
+    font-size: var(--text-3xl);
+    line-height: var(--tw-leading, var(--text-3xl--line-height));
+    --tw-font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-white);
+    @media (width >= 48rem) {
+      font-size: var(--text-4xl);
+      line-height: var(--tw-leading, var(--text-4xl--line-height));
+    }
+  }
   .text-center {
     text-align: center;
+  }
+  .text-left {
+    text-align: left;
   }
   .figure-small-head {
     font-size: var(--text-4xl);
@@ -1310,10 +1355,6 @@
   .font-semibold {
     --tw-font-weight: var(--font-weight-semibold);
     font-weight: var(--font-weight-semibold);
-  }
-  .tracking-wide {
-    --tw-tracking: var(--tracking-wide);
-    letter-spacing: var(--tracking-wide);
   }
   .tracking-wider {
     --tw-tracking: var(--tracking-wider);
@@ -1924,6 +1965,12 @@
     .xl\:w-96 {
       width: calc(var(--spacing) * 96);
     }
+  }
+}
+@layer base {
+  :where(a, button, input, select, textarea):focus-visible {
+    outline: 2px solid var(--color-red-400);
+    outline-offset: 3px;
   }
 }
 @property --tw-duration {

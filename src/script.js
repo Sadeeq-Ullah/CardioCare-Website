@@ -39,7 +39,8 @@ figCount.forEach(count => {
 // 1. DOM ELEMENTS
 // ==========================================
 let trackId = document.querySelector("#testi-track");
-let slidLeftBtn = document.querySelector("#left-btn");
+let sliderRegion = document.querySelector("#testimonial-slider");
+let slideLeftBtn = document.querySelector("#left-btn");
 let slideRightBtn = document.querySelector("#right-btn");
 let snapBtn = document.querySelectorAll(".snap-btn");
 
@@ -47,12 +48,14 @@ let snapBtn = document.querySelectorAll(".snap-btn");
 // 2. CONFIGURATION
 // ==========================================
 let curIndex = 0;
-let trackGap = parseInt(getComputedStyle(trackId).gap) || 0;
 let timer = null;
+let isHoveringSlider = false;
+let hasSliderFocus = false;
+let reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
 // Same breakpoints as Tailwind: md = 768px, lg = 1024px
 let getVisible = () => window.innerWidth >= 1024 ? 3 : window.innerWidth >= 768 ? 2 : 1;
-let getSlides = () => trackId.children.length - getVisible() + 1;
+let getPositions = () => Math.max(trackId.children.length - getVisible() + 1, 1);
 
 // ==========================================
 // 3. HELPER FUNCTIONS
@@ -60,8 +63,9 @@ let getSlides = () => trackId.children.length - getVisible() + 1;
 let updateSliderUI = () => {
     snapBtn.forEach((item, i) => {
         item.style.width = "0px";
-        item.style.display = i < getSlides() ? "" : "none";
+        item.style.display = i < getPositions() ? "" : "none";
         item.classList.toggle("bg-red-600", i === curIndex);
+        item.setAttribute("aria-pressed", String(i === curIndex));
     });
 
     if (snapBtn[curIndex]) {
@@ -69,17 +73,23 @@ let updateSliderUI = () => {
     }
 
     // Measured at move time, so it is always correct after a resize
-    let moveDistance = trackId.children[0].offsetWidth + trackGap;
-    trackId.style.transition = `transform 0.5s ease-in-out`;
+    let trackGap = parseFloat(getComputedStyle(trackId).gap) || 0;
+    let moveDistance = trackId.children[0].getBoundingClientRect().width + trackGap;
+    trackId.style.transition = reducedMotion.matches ? "none" : "transform 0.5s ease-in-out";
     trackId.style.transform = `translateX(-${curIndex * moveDistance}px)`;
 };
 
-let startAutoSlide = () => {
+let stopAutoSlide = () => {
     if (timer) clearInterval(timer);
+    timer = null;
+};
 
+let startAutoSlide = () => {
+    stopAutoSlide();
+    if (reducedMotion.matches || document.hidden || isHoveringSlider || hasSliderFocus) return;
     timer = setInterval(() => {
         curIndex++;
-        if (curIndex >= getSlides()) {
+        if (curIndex >= getPositions()) {
             curIndex = 0;
         }
         updateSliderUI();
@@ -87,7 +97,6 @@ let startAutoSlide = () => {
 };
 
 let resetTimerOnInteraction = () => {
-    clearInterval(timer);
     startAutoSlide();
 };
 
@@ -98,25 +107,25 @@ updateSliderUI();
 startAutoSlide();
 
 snapBtn.forEach((snapChild, index) => {
-    snapChild.addEventListener('click', () => {
+    snapChild.addEventListener("click", () => {
         curIndex = index;
         updateSliderUI();
         resetTimerOnInteraction();
     });
 });
 
-slidLeftBtn.addEventListener('click', () => {
+slideLeftBtn.addEventListener("click", () => {
     curIndex--;
     if (curIndex < 0) {
-        curIndex = getSlides() - 1;
+        curIndex = getPositions() - 1;
     }
     updateSliderUI();
     resetTimerOnInteraction();
 });
 
-slideRightBtn.addEventListener('click', () => {
+slideRightBtn.addEventListener("click", () => {
     curIndex++;
-    if (curIndex >= getSlides()) {
+    if (curIndex >= getPositions()) {
         curIndex = 0;
     }
     updateSliderUI();
@@ -125,7 +134,46 @@ slideRightBtn.addEventListener('click', () => {
 
 // Keep the index valid when the screen size changes
 window.addEventListener("resize", () => {
-    if (curIndex >= getSlides()) curIndex = getSlides() - 1;
+    if (curIndex >= getPositions()) curIndex = getPositions() - 1;
+    updateSliderUI();
+});
+
+sliderRegion.addEventListener("mouseenter", () => {
+    isHoveringSlider = true;
+    stopAutoSlide();
+});
+
+sliderRegion.addEventListener("mouseleave", () => {
+    isHoveringSlider = false;
+    startAutoSlide();
+});
+
+sliderRegion.addEventListener("focusin", () => {
+    hasSliderFocus = true;
+    stopAutoSlide();
+});
+
+sliderRegion.addEventListener("focusout", (event) => {
+    if (!sliderRegion.contains(event.relatedTarget)) {
+        hasSliderFocus = false;
+        startAutoSlide();
+    }
+});
+
+document.addEventListener("visibilitychange", () => {
+    if (document.hidden) {
+        stopAutoSlide();
+    } else {
+        startAutoSlide();
+    }
+});
+
+reducedMotion.addEventListener("change", () => {
+    if (reducedMotion.matches) {
+        stopAutoSlide();
+    } else {
+        startAutoSlide();
+    }
     updateSliderUI();
 });
 
@@ -133,11 +181,12 @@ let faqItems = document.querySelectorAll(".faq-item");
 
 faqItems.forEach((faqItem) => {
     let isOpen = false;
-    let faqSwitche = faqItem.querySelector(".faq-switch");
+    let faqSwitch = faqItem.querySelector(".faq-switch");
     let textDisplay = faqItem.querySelector(".text-display");
     let svgIcon = faqItem.querySelector(".faq-icon");
-    faqSwitche.addEventListener('click', () => {
+    faqSwitch.addEventListener("click", () => {
         isOpen = !isOpen;
+        faqSwitch.setAttribute("aria-expanded", String(isOpen));
         if (isOpen) {
             textDisplay.style.gridTemplateRows = '1fr';
             svgIcon.style.transform = 'rotate(45deg)';
@@ -155,11 +204,13 @@ let menu = document.querySelector("#mobile-nav-menu");
 hamberger_btn.addEventListener('click', () => {
     menu.classList.add("flex");
     menu.classList.remove("hidden");
+    hamberger_btn.setAttribute("aria-expanded", "true");
 })
 
 document.querySelector("#cross-sign").addEventListener('click', () => {
     menu.classList.add("hidden");
     menu.classList.remove("flex");
+    hamberger_btn.setAttribute("aria-expanded", "false");
 });
 
 let btn = document.querySelector("#scroll-btn");
